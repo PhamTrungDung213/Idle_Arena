@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b615d431be3bf1f48abaf686bb97f6be, type: 3}
+  m_Name: OpponentModelConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.OpponentModelConfigSO
+  EnableOpponentModeling: 1
+  ConfidenceK: 6
+  MinConfidenceToAct: 0.22
+  MinSamplesForContext: 4
+  ModelDecayPerHiep: 0.97
+  MaxEffectiveSamples: 60
+  MaxModelInfluence: 0.2
+  ReferenceUtilityScale: 60
+  WeightHitLowestHp: 3.2
+  WeightHitLeader: 2.8
+  WeightRevenge: 3
+  WeightHitMe: 1.6
+  WeightFocusFire: 1.8
+  SoftmaxTemperature: 0.65
+  DefendWhenTargetedWeight: 0.35
+  PreemptAttackerWeight: 0.45
+  PileOnWeakTargetWeight: 0.75
+  AvoidGrudgerWeight: 1.45
+  TradeDeceiveAcceptPenalty: 12
+  TradeDeceiveDetectBonus: 0.25
+  DiplomacyBetrayAcceptWeight: 0.65
+  DiplomacyPreemptBetrayWeight: 11
+  AccuracyEmaAlpha: 0.14
+  TrustSaturationSkill: 0.26
+  MinPredictionsForTrust: 3
+  InsightHighlightThreshold: 0.68
+  CoreMilestoneConfidence: 0.85
+  InnerThoughtCooldownRounds: 3

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96c4bccb42f129b4b94ec72e2ca53136, type: 3}
+  m_Name: GraphicsTierConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.GraphicsTierConfig
+  Presets:
+  - Tier: 0
+    DisplayName: "Eco (iGPU / Ti\u1EBFt ki\u1EC7m)"
+    FocusedFps: 60
+    UnfocusedFps: 20
+    UnfocusedRenderInterval: 3
+    EnableBloom: 0
+    BloomIntensity: 0
+    EnableDynamic2DLights: 0
+    EnableFullShaderFX: 0
+    ParticleBudgetMultiplier: 0.5
+    EnableGpuComputeAI: 0
+    GpuRolloutCount: 0
+  - Tier: 1
+    DisplayName: "Balanced (Laptop / iGPU m\u1EA1nh)"
+    FocusedFps: 60
+    UnfocusedFps: 30
+    UnfocusedRenderInterval: 2
+    EnableBloom: 1
+    BloomIntensity: 0.35
+    EnableDynamic2DLights: 0
+    EnableFullShaderFX: 1
+    ParticleBudgetMultiplier: 0.75
+    EnableGpuComputeAI: 1
+    GpuRolloutCount: 64
+  - Tier: 2
+    DisplayName: "High (Card r\u1EDDi dGPU)"
+    FocusedFps: 60
+    UnfocusedFps: 30
+    UnfocusedRenderInterval: 1
+    EnableBloom: 1
+    BloomIntensity: 0.65
+    EnableDynamic2DLights: 1
+    EnableFullShaderFX: 1
+    ParticleBudgetMultiplier: 1
+    EnableGpuComputeAI: 1
+    GpuRolloutCount: 512

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ceab0fd024db0a4a93f976393221b4e, type: 3}
+  m_Name: AI_1_Coc
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.AIPersonalityConfig
+  AiId: 1
+  DisplayName: "C\u1ECDc"
+  ArchetypeLabel: "N\xF3ng n\u1EA3y \xB7 B\u1ED1c \u0111\u1ED3ng"
+  PersonalityType: 1
+  AvatarSprite: {fileID: 21300000, guid: 271ccb4710c0a904a90fbe9904bfd317, type: 3}
+  ThemeColor: {r: 1, g: 0.38, b: 0.34, a: 1}
+  VoicePitch: 0.85
+  InitialCivilityMask: 0.84
+  MaskDecaySpeed: 0.18
+  Stubbornness: 0.74
+  Greediness: 0.45
+  Aggressiveness: 0.92
+  DeceptionTendency: 0.3
+  PrivateChatTendency: 0.28
+  RecallMessageTendency: 0.62
+  DeleteMessageTendency: 0.22
+  SilenceOnGoodLootTendency: 0.15
+  VCoinSpendWillingness: 0.8
+  PreferredClasses: 01000000030000000200000004000000i

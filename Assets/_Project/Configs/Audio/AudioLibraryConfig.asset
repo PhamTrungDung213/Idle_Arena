@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67a67b117f812c742b3222ffaf470bab, type: 3}
+  m_Name: AudioLibraryConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.AudioLibraryConfig
+  MainMixer: {fileID: 0}
+  BgmIdleLobby: {fileID: 8300000, guid: 4e7e2bad00b91ef4485ab3d6beb1fbd4, type: 3}
+  BgmCombatLoop: {fileID: 8300000, guid: 7131f2a9073c48347bd412d58f2240af, type: 3}
+  AiVoiceBlips:
+  - {fileID: 8300000, guid: ccd4813116995834d88cbe81bbb6b107, type: 3}
+  - {fileID: 8300000, guid: 0e00e6786b445c24ca0b1ff4f842896c, type: 3}
+  - {fileID: 8300000, guid: 2b8e96f9114f9064aad24a4dbba7f75e, type: 3}
+  - {fileID: 8300000, guid: 9d26d703a8051ef4dbaa37834b3fe82c, type: 3}
+  SfxSlash: {fileID: 8300000, guid: 444914523b2b8094da98f1a12c7413e2, type: 3}
+  SfxBerserk: {fileID: 8300000, guid: f365158e169d3944d8e9a8da237aa3b8, type: 3}
+  SfxArrowMulti: {fileID: 8300000, guid: a89d6e84fdfeabe4c94bded0d0331ca6, type: 3}
+  SfxArrowSnipe: {fileID: 8300000, guid: 41dc1f4b5a0144846ac8ee92052dc793, type: 3}
+  SfxFire: {fileID: 8300000, guid: 1ddc0d1f26230124e8d8252a4b4ee4f5, type: 3}
+  SfxWater: {fileID: 8300000, guid: 2e8402d546a80004a987edcbcf9b06ef, type: 3}
+  SfxLightning: {fileID: 8300000, guid: 6f2142a6a47155c40bf1c8d8b52d7f03, type: 3}
+  SfxComboNova: {fileID: 8300000, guid: 97526b8fde61c8648a94096cf3d98009, type: 3}
+  SfxShieldUp: {fileID: 8300000, guid: b182aa081f8908d4497bd3f4bc236a65, type: 3}
+  SfxShieldDetonate: {fileID: 8300000, guid: e82c8589f50ec8d408bd57f5e6ec9ee8, type: 3}
+  SfxHeal: {fileID: 8300000, guid: d5bc2a75d61a5db41af477944d0701a1, type: 3}
+  SfxHit: {fileID: 8300000, guid: 554772c91bc46c042a9243640d033ded, type: 3}
+  SfxCrit: {fileID: 8300000, guid: 306ddbe3381a29243b1ec2b3f0670119, type: 3}
+  SfxUiClick: {fileID: 8300000, guid: 1ff45578266c17647a2a01107bc1bf8e, type: 3}
+  SfxTabSwitch: {fileID: 8300000, guid: 3148ddf485bb38849ad91f28c0fb6481, type: 3}
+  SfxChatNotify: {fileID: 8300000, guid: 438217866ae9dc249ab212e05fcf0beb, type: 3}
+  SfxMessageRecall: {fileID: 8300000, guid: 860ccfef3913b2d4dba153f5b94c16d0, type: 3}
+  SfxShopBuy: {fileID: 8300000, guid: fa0e1e127eb0160419358021903067c9, type: 3}
+  SfxTradeAccept: {fileID: 8300000, guid: 10ec0836bc317f8488194f9eacff1705, type: 3}
+  SfxTradeReject: {fileID: 8300000, guid: 257eda4ae4dc6e346a6dfa373b13c22f, type: 3}
+  SfxDiceRoll: {fileID: 8300000, guid: 20be27fa6f7d7084296fa80fc984dfd5, type: 3}
+  SfxLegendaryDrop: {fileID: 8300000, guid: 40ad12c1b09db164cadb613d3297336d, type: 3}
+  SfxPhaseHorn: {fileID: 8300000, guid: d71917a91168b1b469ba4dad8b935fad, type: 3}
+  SfxSectionVictory: {fileID: 8300000, guid: a61dd1c9def3f4747be139d1a266b571, type: 3}

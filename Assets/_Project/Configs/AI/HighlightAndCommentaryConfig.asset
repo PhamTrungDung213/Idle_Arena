@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6610aae5f327a8f4c91f0c45e9f3beec, type: 3}
+  m_Name: HighlightAndCommentaryConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HighlightAndCommentaryConfigSO
+  EnableHighlightsAndCommentary: 1
+  CommentatorName: "B\xECnh Lu\u1EADn Vi\xEAn"
+  CommentatorStyle: "H\xE0o h\u1EE9ng, s\u1EAFc s\u1EA3o, \u0111\u1EADm ch\u1EA5t \u0111\u1EA5u tr\u01B0\u1EDDng chi\u1EBFn thu\u1EADt"
+  CommentatorColor: {r: 0.98, g: 0.84, b: 0.36, a: 1}
+  CommentaryMinGapSeconds: 2.6
+  InterruptScoreThreshold: 80
+  StingerScoreThreshold: 70
+  AntiRepeatWindow: 3
+  EnableLlmEndOfRoundRewrite: 0
+  LlmRewriteTimeoutSeconds: 4.5
+  MaxCommentaryChars: 110
+  ScoreBetrayal: 85
+  ScoreComeback: 80
+  ScoreRevenge: 75
+  ScoreWantedDown: 70
+  ScoreAllianceEndsInBlood: 60
+  ScoreUpset: 55
+  ScoreScamRevealed: 50
+  ScoreFinalDuel: 50
+  ScoreKillSteal: 45
+  ScoreClutchDefense: 40
+  ScoreStreak: 40
+  ScoreBigHit: 35
+  ScoreLegendaryDrop: 30
+  ScoreFirstBlood: 15
+  ComebackHpThreshold: 0.15
+  FinalDuelHpThreshold: 0.4
+  KillStealPriorHpThreshold: 0.1
+  ClutchDefenseHpRatio: 0.4
+  BigHitHpRatio: 0.35
+  StreakRoundsRequired: 3
+  NoveltyWindowRounds: 5
+  NoveltyPenalty: 0.72
+  MaxHighlightsPerRound: 3
+  MaxHistoryHighlights: 50
+  RivalryTier1Score: 2
+  RivalryTier2Score: 5
+  RivalryTier3Score: 9
+  DramaWeightHighlights: 34
+  DramaWeightLeadChanges: 18
+  DramaWeightComeback: 14
+  DramaWeightDiplomacy: 14
+  DramaWeightActionPace: 10
+  DramaWeightCloseFight: 10
+  DramaPenaltyStall: 14
+  DramaPenaltyDominance: 18
+  BoringDramaThreshold: 34
+  IconBetrayal: {fileID: 21300000, guid: d96965c32315d0242b4a69550f5f2949, type: 3}
+  IconComeback: {fileID: 21300000, guid: 0bcbce68c3fca964e8c10ffcbad85b76, type: 3}
+  IconRevenge: {fileID: 21300000, guid: cfc05b359670244468176a52631ef991, type: 3}
+  IconWanted: {fileID: 21300000, guid: c479e2dbfb2293d4abad0ce26a014f30, type: 3}
+  IconUpset: {fileID: 21300000, guid: a8ce90b40b011cb4cb83b3a4c41b7363, type: 3}
+  IconBigHit: {fileID: 21300000, guid: 2484ca3da86282746a159ce762dc1d0d, type: 3}
+  IconClutch: {fileID: 21300000, guid: f92aaf2743509bb4fb633762b403fa46, type: 3}
+  IconLoot: {fileID: 21300000, guid: e7cff9a0de9b1464ba0ac7663c058d06, type: 3}
+  IconStarFilled: {fileID: 21300000, guid: 3a027eb83e6e4c94a95f357f2ea1e84c, type: 3}
+  IconStarEmpty: {fileID: 21300000, guid: 31dea17944d510f44abb6592c7ee9caf, type: 3}
+  IconRivalrySkull: {fileID: 21300000, guid: 03034a9a891b4bb48a2ef2a8d5f4b4d5, type: 3}

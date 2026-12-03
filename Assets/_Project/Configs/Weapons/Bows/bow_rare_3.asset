@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: bow_rare_3
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: bow_rare_3
+  DisplayName: "N\u1ECF B\u1EA1c S\u1EAFc B\xE9n"
+  Description: "N\u1ECF B\u1EA1c S\u1EAFc B\xE9n (Rare) cho Archer. Sai class ch\u1EC9 nh\u1EADn +20 HP."
+  WeaponType: 2
+  RequiredClass: 3
+  Rarity: 1
+  Icon: {fileID: 21300000, guid: 65f0f052d57d21a4591dc3e488f6b1da, type: 3}
+  HpBonus: 20
+  AttackBonus: 11
+  DefenseBonus: 2
+  ManaBonus: 0
+  CritChanceBonus: 0.065
+  SpecialEffect: 3
+  SpecialValue: 13.5
+  CustomBuyPrice: 0

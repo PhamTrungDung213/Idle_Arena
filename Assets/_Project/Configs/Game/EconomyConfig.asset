@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8aaf4915aa249464db841df748127826, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.EconomyConfig
+  StartingCoinPerSection: 10
+  RoundWinnerCoinReward: 7
+  RoundLoserCoinReward: 10
+  Round1EliminatedCoinReward: 0
+  SectionWinnerVCoinReward: 10
+  VCoinToCoinExchangeRate: 10
+  MaxReserveWeaponSlots: 4
+  ShopWeaponOfferCount: 5
+  CommonWeaponPrice: 6
+  RareWeaponPrice: 11
+  EpicWeaponPrice: 18
+  LegendaryWeaponPrice: 28
+  BaseCommonPercent: 65
+  BaseRarePercent: 25
+  BaseEpicPercent: 9
+  BaseLegendaryPercent: 1
+  LegendaryPityIncrementPercent: 0.5
+  MaxLegendaryPercent: 50

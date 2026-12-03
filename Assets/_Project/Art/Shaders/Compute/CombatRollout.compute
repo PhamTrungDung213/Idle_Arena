@@ -1,0 +1,106 @@
+#pragma kernel CSMain
+
+// GPU Monte-Carlo tactical rollout evaluator for AI Arena Idle.
+// Evaluates candidate actions in parallel across rollouts on dGPU / Balanced tiers;
+// automatically bypassed for CPU fallback on Eco (iGPU) devices.
+
+struct CandidateInput
+{
+    float actorHpRatio;
+    float targetHp;
+    float expectedDamage;
+    float expectedSelfHeal;
+    float targetShieldActive;
+    float targetShieldAbsorbed;
+    float targetShieldAttackers;
+    float targetIsChanneling;
+    float targetRoundWins;
+    float actorAggression;
+    float shieldRespectWeight;
+    float antiComboWeight;
+    float leaderFocusWeight;
+    float riskWeight;
+    float isAoeAction;
+    float baseHeuristicBonus;
+};
+
+StructuredBuffer<CandidateInput> _Candidates;
+RWStructuredBuffer<float> _Scores;
+
+int _CandidateCount;
+int _RolloutsPerCandidate;
+uint _Seed;
+
+uint NextHash(inout uint state)
+{
+    state ^= state << 13;
+    state ^= state >> 17;
+    state ^= state << 5;
+    return state;
+}
+
+float Rand01(inout uint state)
+{
+    return (NextHash(state) & 0x00FFFFFF) / 16777216.0;
+}
+
+[numthreads(64, 1, 1)]
+void CSMain(uint3 id : SV_DispatchThreadID)
+{
+    int idx = (int)id.x;
+    if (idx >= _CandidateCount) return;
+
+    CandidateInput c = _Candidates[idx];
+    uint rng = _Seed ^ (uint)(idx * 747796405u + 2891336453u);
+
+    int rollouts = max(1, _RolloutsPerCandidate);
+    float totalScore = 0.0;
+
+    for (int r = 0; r < rollouts; r++)
+    {
+        // Stochastic crit & damage variance rollout
+        float variance = 0.88 + Rand01(rng) * 0.24;
+        float crit = Rand01(rng) < 0.15 ? 1.5 : 1.0;
+        float dmg = c.expectedDamage * variance * crit;
+
+        float score = dmg * (1.0 + c.actorAggression * 0.45);
+        score += c.expectedSelfHeal * (1.35 + (1.0 - c.actorHpRatio) * 1.4);
+
+        // Lethal kill reward
+        if (c.targetHp > 0.0 && dmg >= c.targetHp)
+        {
+            score += 48.0 + c.targetRoundWins * 16.0 * c.leaderFocusWeight;
+        }
+
+        // Leader pressure reward
+        score += c.targetRoundWins * 9.0 * c.leaderFocusWeight;
+
+        // Interrupting channeling Mage combo reward
+        if (c.targetIsChanneling > 0.5)
+        {
+            score += 24.0 * c.antiComboWeight;
+        }
+
+        // Paladin shield detonation risk penalty:
+        // Exact formula: detonationPerTarget = totalAbsorbed / distinctAttackers.
+        // Hitting a shielded Paladin when few attackers hit it creates huge detonation payback!
+        if (c.targetShieldActive > 0.5 && dmg > 0.0)
+        {
+            float nextAbsorbed = c.targetShieldAbsorbed + dmg * 0.55;
+            float nextAttackers = max(1.0, c.targetShieldAttackers + (c.targetShieldAttackers < 1.0 ? 1.0 : 0.35));
+            float predictedDetonation = nextAbsorbed / nextAttackers;
+            float riskPenalty = predictedDetonation * (0.95 + c.shieldRespectWeight * 0.85) * (1.2 - c.riskWeight * 0.4);
+            score -= riskPenalty;
+        }
+
+        // AoE bonus
+        if (c.isAoeAction > 0.5)
+        {
+            score += 6.0 * c.actorAggression;
+        }
+
+        totalScore += score + c.baseHeuristicBonus;
+    }
+
+    _Scores[idx] = totalScore / (float)rollouts;
+}

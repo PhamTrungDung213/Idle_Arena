@@ -1,0 +1,203 @@
+{
+  "frames": [
+    {
+      "filename": "Warrior_Death 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 90
+    },
+    {
+      "filename": "Warrior_Death 1",
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 100
+    },
+    {
+      "filename": "Warrior_Death 2",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Warrior_Death 3",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Warrior_Death 4",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Warrior_Death 5",
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "duration": 220
+    }
+  ],
+  "meta": {
+    "app": "pixelsmith",
+    "version": "0.2.0",
+    "image": "Warrior_Death.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 384,
+      "h": 64
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Warrior_Death",
+        "from": 0,
+        "to": 5,
+        "direction": "forward"
+      }
+    ],
+    "pixelsmith": {
+      "cellWidth": 64,
+      "cellHeight": 64,
+      "columns": 6,
+      "ppu": 64,
+      "pivot": "bottom",
+      "loop": false,
+      "events": [
+        {
+          "frame": 4,
+          "name": "land"
+        }
+      ],
+      "palette": [
+        "#0f121d",
+        "#1c2235",
+        "#2d3448",
+        "#1b3854",
+        "#28546e",
+        "#2b6e78",
+        "#559e90",
+        "#75fde9",
+        "#4a2720",
+        "#85553b",
+        "#b56e40",
+        "#d99b66",
+        "#977428",
+        "#f28c37",
+        "#fab849",
+        "#fbf3b4",
+        "#c88a68",
+        "#f2cfb0",
+        "#596480",
+        "#a5b6d9",
+        "#f4f6fc",
+        "#6e1b22",
+        "#b82d34",
+        "#ea4a48",
+        "#2a1e5c",
+        "#5a3aa8",
+        "#9370eb",
+        "#4da6ff",
+        "#153b24",
+        "#1d6639",
+        "#4f9c54",
+        "#99c866"
+      ]
+    }
+  }
+}

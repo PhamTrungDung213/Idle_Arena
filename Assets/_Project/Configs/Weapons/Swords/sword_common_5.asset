@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: sword_common_5
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: sword_common_5
+  DisplayName: "\u0110o\u1EA3n Ki\u1EBFm \u0110\xE1"
+  Description: "\u0110o\u1EA3n Ki\u1EBFm \u0110\xE1 (Common) cho Warrior. Sai class ch\u1EC9 nh\u1EADn +16 HP."
+  WeaponType: 0
+  RequiredClass: 1
+  Rarity: 0
+  Icon: {fileID: 21300000, guid: 2ed5e416efebc8e439729833c27bab86, type: 3}
+  HpBonus: 16
+  AttackBonus: 6
+  DefenseBonus: 1
+  ManaBonus: 0
+  CritChanceBonus: 0
+  SpecialEffect: 0
+  SpecialValue: 0
+  CustomBuyPrice: 0

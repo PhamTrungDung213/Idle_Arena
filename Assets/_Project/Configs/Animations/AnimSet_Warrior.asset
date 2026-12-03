@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3207de69bbeb74f80e514d08d2419d, type: 3}
+  m_Name: AnimSet_Warrior
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HeroAnimationSetSO
+  ClassType: 1
+  PortraitSprite: {fileID: 21300000, guid: d98c8e0f86e9cd741980c5a5b3487fe8, type: 3}
+  Idle:
+    ClipName: Warrior_Idle
+    Loop: 1
+    Frames:
+    - {fileID: 7384290322352760091, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: 5558041129755138300, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: 5494728702781700201, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: 855971943943930739, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: 8590257050535953886, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: -1175184007495930954, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    FrameDurationsSec:
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.145
+    - 0.165
+    Events: []
+  Attack:
+    ClipName: Warrior_Attack
+    Loop: 0
+    Frames:
+    - {fileID: -4300964748288289610, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: 6685391705868418916, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: -7024858587308432271, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: -894263113294669211, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: 1406182379018325624, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: -4472242783719575159, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    FrameDurationsSec:
+    - 0.085
+    - 0.075
+    - 0.11
+    - 0.095
+    - 0.09
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Skill:
+    ClipName: Warrior_Skill
+    Loop: 0
+    Frames:
+    - {fileID: -6364222571028543707, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    - {fileID: 8887805548914847611, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    - {fileID: 7974129334099334165, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    - {fileID: 6950243811024757586, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    - {fileID: 2201962057499213183, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    - {fileID: 3805724806788458069, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+    FrameDurationsSec:
+    - 0.105
+    - 0.095
+    - 0.125
+    - 0.105
+    - 0.095
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Hurt:
+    ClipName: Warrior_Hurt
+    Loop: 0
+    Frames:
+    - {fileID: -1446483944003759541, guid: 1313d0b5a16e1b34d907bf544a4c9529, type: 3}
+    - {fileID: -32871143438011382, guid: 1313d0b5a16e1b34d907bf544a4c9529, type: 3}
+    - {fileID: 9205332447583802309, guid: 1313d0b5a16e1b34d907bf544a4c9529, type: 3}
+    - {fileID: 1139778975, guid: 1313d0b5a16e1b34d907bf544a4c9529, type: 3}
+    FrameDurationsSec:
+    - 0.07
+    - 0.095
+    - 0.085
+    - 0.09
+    Events: []
+  Death:
+    ClipName: Warrior_Death
+    Loop: 0
+    Frames:
+    - {fileID: -1097431632310897903, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: 271549309361462345, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: 6688027603007694729, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: -1186849901646134978, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: 8393306828010330388, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: 7997687851350633716, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    FrameDurationsSec:
+    - 0.09
+    - 0.1
+    - 0.11
+    - 0.125
+    - 0.145
+    - 0.22
+    Events:
+    - FrameIndex: 4
+      EventName: land

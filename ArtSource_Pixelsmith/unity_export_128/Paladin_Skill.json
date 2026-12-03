@@ -1,0 +1,203 @@
+{
+  "frames": [
+    {
+      "filename": "Paladin_Skill 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 105
+    },
+    {
+      "filename": "Paladin_Skill 1",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Paladin_Skill 2",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Paladin_Skill 3",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 105
+    },
+    {
+      "filename": "Paladin_Skill 4",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Paladin_Skill 5",
+      "frame": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 95
+    }
+  ],
+  "meta": {
+    "app": "pixelsmith",
+    "version": "0.2.0",
+    "image": "Paladin_Skill.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 768,
+      "h": 128
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Paladin_Skill",
+        "from": 0,
+        "to": 5,
+        "direction": "forward"
+      }
+    ],
+    "pixelsmith": {
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "columns": 6,
+      "ppu": 64,
+      "pivot": "bottom",
+      "loop": false,
+      "events": [
+        {
+          "frame": 2,
+          "name": "hit"
+        }
+      ],
+      "palette": [
+        "#0f121d",
+        "#1c2235",
+        "#2d3448",
+        "#1b3854",
+        "#28546e",
+        "#2b6e78",
+        "#559e90",
+        "#75fde9",
+        "#4a2720",
+        "#85553b",
+        "#b56e40",
+        "#d99b66",
+        "#977428",
+        "#f28c37",
+        "#fab849",
+        "#fbf3b4",
+        "#c88a68",
+        "#f2cfb0",
+        "#596480",
+        "#a5b6d9",
+        "#f4f6fc",
+        "#6e1b22",
+        "#b82d34",
+        "#ea4a48",
+        "#2a1e5c",
+        "#5a3aa8",
+        "#9370eb",
+        "#4da6ff",
+        "#153b24",
+        "#1d6639",
+        "#4f9c54",
+        "#99c866"
+      ]
+    }
+  }
+}

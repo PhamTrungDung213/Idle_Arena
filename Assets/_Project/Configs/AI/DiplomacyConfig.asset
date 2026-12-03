@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da851a39d690bad408ab4e4d69d2e9bf, type: 3}
+  m_Name: DiplomacyConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.DiplomacyConfigSO
+  EnableDiplomacy: 1
+  CeasefireTurns: 2
+  MaxAlliancesPerAi: 1
+  MaxCeasefiresPerAi: 1
+  PactCooldownTurns: 2
+  FocusFireBonusPercent: 0.08
+  BackstabBonusPercent: 0.25
+  TrustBetrayalVictimDelta: -1
+  TrustBetrayalWitnessDelta: -0.4
+  TrustHonoredDelta: 0.15
+  BetrayalCivilityMaskDecay: 0.12
+  WantedDurationRounds: 2
+  WantedKillRewardCoin: 8
+  PactTargetPenalty: 11
+  WantedTargetBonus: 8
+  BetrayalThresholdBias: 0.5
+  AcceptThreshold: 0.78
+  PreCombatDiplomacyDelaySeconds: 1.2

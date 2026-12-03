@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ceab0fd024db0a4a93f976393221b4e, type: 3}
+  m_Name: AI_0_Bip
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.AIPersonalityConfig
+  AiId: 0
+  DisplayName: "B\xEDp"
+  ArchetypeLabel: "Vui t\xEDnh \xB7 H\xF2a \u0111\u1ED3ng"
+  PersonalityType: 0
+  AvatarSprite: {fileID: 21300000, guid: 4cb2740bc35679e4299c9bffb9df2c26, type: 3}
+  ThemeColor: {r: 0.38, g: 0.9, b: 0.72, a: 1}
+  VoicePitch: 1.15
+  InitialCivilityMask: 0.96
+  MaskDecaySpeed: 0.08
+  Stubbornness: 0.22
+  Greediness: 0.25
+  Aggressiveness: 0.35
+  DeceptionTendency: 0.18
+  PrivateChatTendency: 0.35
+  RecallMessageTendency: 0.2
+  DeleteMessageTendency: 0.08
+  SilenceOnGoodLootTendency: 0.2
+  VCoinSpendWillingness: 0.55
+  PreferredClasses: 04000000030000000200000001000000i

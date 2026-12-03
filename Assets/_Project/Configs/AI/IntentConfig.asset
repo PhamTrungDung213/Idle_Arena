@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bbb7a14e93760c45b533eeba37b68e4, type: 3}
+  m_Name: IntentConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.IntentConfigSO
+  EnableStrategicIntent: 1
+  EnableMidRoundReplan: 0
+  ReplanLowHpThreshold: 0.3
+  IntentTimeoutSeconds: 8
+  LlmMaxOutputTokens: 320
+  LlmTemperature: 0.7
+  MaxIntentInfluence: 14
+  TargetBiasScale: 12
+  AggressionBiasScale: 5.5
+  CautionBiasScale: 6.5
+  GreedShopScale: 9
+  IntentDecayPerTurn: 0.08
+  MinDecayFactor: 0.4
+  MaxTargetEntries: 3
+  MaxPublicLineChars: 120
+  MaxInnerThoughtChars: 160
+  MaxPlanSummaryChars: 80

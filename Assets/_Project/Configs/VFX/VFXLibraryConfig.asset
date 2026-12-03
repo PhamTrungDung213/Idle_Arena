@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d52cdd62871a74747a335bf350ecb7b1, type: 3}
+  m_Name: VFXLibraryConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.VFXLibraryConfig
+  Entries:
+  - Key: VFX_Slash
+    Prefab: {fileID: 1435149911297596949, guid: 13c31dc68eb661f4499f601cea26ef83, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_BerserkAura
+    Prefab: {fileID: 4048942304899241722, guid: aee5a9ecf487a454baea2fffb8c316ef, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_FireBurst
+    Prefab: {fileID: 7661908303600188778, guid: fcd18add3038c5e479cfb31fee112bb7, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_WaterSplash
+    Prefab: {fileID: 5990638121516356796, guid: 1e2db33a5f8713c428d36872f0ae50c4, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_Lightning
+    Prefab: {fileID: 7053435430045457857, guid: 5beefb904fcf87e4f8ef19ecc1b70e4a, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_ComboNova
+    Prefab: {fileID: 5057305173808670352, guid: 429e713ad50e227419353ee72647c803, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_ShieldDome
+    Prefab: {fileID: 1430974439612491688, guid: 0764b6feb395ad241a8a14cf871c078b, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_ShieldExplode
+    Prefab: {fileID: 7940008821885901146, guid: 7e248706e394de74f97239d1e4267af1, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_Heal
+    Prefab: {fileID: 8910105796145369002, guid: 4ac668d725002c54ba84eebae6f31251, type: 3}
+    PrewarmCount: 4
+  - Key: VFX_LegendaryDrop
+    Prefab: {fileID: 2495951714797978380, guid: f84e21ca16e1a3a48859ad5781cca120, type: 3}
+    PrewarmCount: 4
+  - Key: FloatingText
+    Prefab: {fileID: 579254227851298181, guid: 1c76026eda76d644f9bca0eaa94bb98a, type: 3}
+    PrewarmCount: 10
+  - Key: Projectile_Arrow
+    Prefab: {fileID: 2639255512196130773, guid: f64ff529b5f94ea42b4c7f3f00195bd5, type: 3}
+    PrewarmCount: 6
+  - Key: Projectile_Fire
+    Prefab: {fileID: 7312287036486394353, guid: 82c89407ad987474eb628b5729d73da0, type: 3}
+    PrewarmCount: 6
+  - Key: Projectile_Water
+    Prefab: {fileID: 3183661011128069235, guid: e636958b8c8595243a11edaf21f12f40, type: 3}
+    PrewarmCount: 6
+  - Key: Projectile_Bolt
+    Prefab: {fileID: 4243548181317916726, guid: b8a5ca30dca11db4e971d07ca88cd6a1, type: 3}
+    PrewarmCount: 6

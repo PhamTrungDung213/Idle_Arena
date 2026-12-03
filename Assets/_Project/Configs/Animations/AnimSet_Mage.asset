@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3207de69bbeb74f80e514d08d2419d, type: 3}
+  m_Name: AnimSet_Mage
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HeroAnimationSetSO
+  ClassType: 2
+  PortraitSprite: {fileID: 21300000, guid: 09c3514f59d63dd40987317be234942c, type: 3}
+  Idle:
+    ClipName: Mage_Idle
+    Loop: 1
+    Frames:
+    - {fileID: -6657997426889672124, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: -9026677641351557355, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: -6194815591489160847, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: -4410938038089665272, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: 3199948077965399847, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: 3341306361841718472, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    FrameDurationsSec:
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.145
+    - 0.165
+    Events: []
+  Attack:
+    ClipName: Mage_Attack
+    Loop: 0
+    Frames:
+    - {fileID: -9405163499678012, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: 1723512087270485693, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: 1860844736694602470, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: 4744917741578657202, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: 1440159667702531883, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: -5969675174478857154, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    FrameDurationsSec:
+    - 0.085
+    - 0.075
+    - 0.11
+    - 0.095
+    - 0.09
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Skill:
+    ClipName: Mage_Skill
+    Loop: 0
+    Frames:
+    - {fileID: -524979013134692520, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: -958927924417342956, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: -2487186515322142838, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: 1415991741101313674, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: 9128463168093381800, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: 2951116274792149227, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    FrameDurationsSec:
+    - 0.105
+    - 0.095
+    - 0.125
+    - 0.105
+    - 0.095
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Hurt:
+    ClipName: Mage_Hurt
+    Loop: 0
+    Frames:
+    - {fileID: -643184892905196733, guid: 2040f717358564b4a8e611b4ea52362c, type: 3}
+    - {fileID: -3174727861372288436, guid: 2040f717358564b4a8e611b4ea52362c, type: 3}
+    - {fileID: -2877703596098546672, guid: 2040f717358564b4a8e611b4ea52362c, type: 3}
+    - {fileID: 992702528, guid: 2040f717358564b4a8e611b4ea52362c, type: 3}
+    FrameDurationsSec:
+    - 0.07
+    - 0.095
+    - 0.085
+    - 0.09
+    Events: []
+  Death:
+    ClipName: Mage_Death
+    Loop: 0
+    Frames:
+    - {fileID: 1212429204223640244, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -7390643767481379523, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -6246798586452937571, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -5872352226937148191, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -2304820477004009759, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -5491218994231498482, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    FrameDurationsSec:
+    - 0.09
+    - 0.1
+    - 0.11
+    - 0.125
+    - 0.145
+    - 0.22
+    Events:
+    - FrameIndex: 4
+      EventName: land

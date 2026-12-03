@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab63433e02850d94c9786e828e3d3cad, type: 3}
+  m_Name: SkillIconLibrary
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.SkillIconLibrarySO
+  BasicAttack: {fileID: 21300000, guid: 188a86d6670e8f74d97760263201d997, type: 3}
+  WarriorSplitAttack: {fileID: 21300000, guid: 800b127e4671b754fafbd2b230443b5f, type: 3}
+  WarriorShieldBreaker: {fileID: 21300000, guid: bbc785b95c6b4ed4e93990dc1439df9c, type: 3}
+  MageCastFire: {fileID: 21300000, guid: ccb28ea0dd7c2dc42bd92824e78c792b, type: 3}
+  MageCastWater: {fileID: 21300000, guid: fcbf9eb903397544b93ae4f6b6d1e95c, type: 3}
+  MageCastLightning: {fileID: 21300000, guid: ad06a07762daced4e8eb227383b6ec37, type: 3}
+  MageHealTarget: {fileID: 21300000, guid: 8d5643527652fa34f9fdcd327b38d062, type: 3}
+  MageChannelCombo: {fileID: 21300000, guid: 4f80849398a719148900014c9a490dc3, type: 3}
+  ArcherMultiShot: {fileID: 21300000, guid: 80c71236d475e3c409a40acb6a7376c6, type: 3}
+  ArcherSnipeShot: {fileID: 21300000, guid: 99c51e50f95b1af4c922af8b37eb383d, type: 3}
+  ArcherMarkedShot: {fileID: 21300000, guid: 8c4d85c5ab2582148882ad08d73c8eec, type: 3}
+  PaladinRaiseShield: {fileID: 21300000, guid: 8e23124fd7197e94daf5adc64e32aacf, type: 3}
+  PaladinShieldBash: {fileID: 21300000, guid: a1cfb4e9e85006b45829ec904fcb87cd, type: 3}
+  StatusBurn: {fileID: 21300000, guid: 9284ef770750cea4683013cef5a94061, type: 3}
+  StatusArmorBreak: {fileID: 21300000, guid: 2d516449876179a40ab98e3c33da7526, type: 3}
+  StatusMarked: {fileID: 21300000, guid: 72bc4280a069ad04c8b7a16365e28a77, type: 3}

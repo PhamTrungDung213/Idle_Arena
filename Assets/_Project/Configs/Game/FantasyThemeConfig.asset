@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4888089c5136aea45a858310e9f59285, type: 3}
+  m_Name: FantasyThemeConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.FantasyThemeConfig
+  ObsidianBg: {r: 0.078, g: 0.098, b: 0.137, a: 0.96}
+  DeepPlumSlate: {r: 0.11, g: 0.133, b: 0.208, a: 0.96}
+  ModalBackdrop: {r: 0.059, g: 0.071, b: 0.114, a: 0.98}
+  ChatRowBg: {r: 0.095, g: 0.118, b: 0.18, a: 0.68}
+  InnerThoughtBg: {r: 0.118, g: 0.082, b: 0.175, a: 0.72}
+  TradeCardBg: {r: 0.24, g: 0.165, b: 0.065, a: 0.94}
+  ModalScrim: {r: 0.025, g: 0.02, b: 0.045, a: 0.66}
+  BurnishedGold: {r: 0.71, g: 0.431, b: 0.251, a: 1}
+  GoldHighlight: {r: 0.98, g: 0.722, b: 0.286, a: 1}
+  DarkGoldShadow: {r: 0.29, g: 0.153, b: 0.125, a: 1}
+  ActiveCardTint: {r: 1, g: 0.95, b: 0.78, a: 1}
+  InactiveCardTint: {r: 0.94, g: 0.94, b: 0.97, a: 0.99}
+  ParchmentText: {r: 0.984, g: 0.953, b: 0.706, a: 1}
+  MutedParchment: {r: 0.76, g: 0.72, b: 0.62, a: 1}
+  InnerThoughtText: {r: 0.82, g: 0.77, b: 0.92, a: 1}
+  NarratorText: {r: 0.92, g: 0.8, b: 0.51, a: 1}
+  InkOnParchment: {r: 0.059, g: 0.071, b: 0.114, a: 1}
+  HpFill: {r: 0.851, g: 0.22, b: 0.282, a: 1}
+  HpBerserkFill: {r: 1, g: 0.3, b: 0.16, a: 1}
+  HpGhostTrail: {r: 0.969, g: 0.843, b: 0.455, a: 0.92}
+  ManaFill: {r: 0.231, g: 0.51, b: 0.965, a: 1}
+  ShieldFill: {r: 0.361, g: 0.882, b: 0.902, a: 1}
+  HealGreen: {r: 0.133, g: 0.773, b: 0.369, a: 1}
+  BarTrackBg: {r: 0.06, g: 0.05, b: 0.095, a: 1}
+  TabSelectedTint: {r: 1, g: 0.9, b: 0.58, a: 1}
+  TabIdleTint: {r: 0.7, g: 0.65, b: 0.78, a: 0.95}
+  RarityCommon: {r: 0.784, g: 0.761, b: 0.722, a: 1}
+  RarityRare: {r: 0.302, g: 0.651, b: 1, a: 1}
+  RarityEpic: {r: 0.753, g: 0.4, b: 1, a: 1}
+  RarityLegendary: {r: 1, g: 0.792, b: 0.227, a: 1}

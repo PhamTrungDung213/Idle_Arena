@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: shield_legendary_1
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: shield_legendary_1
+  DisplayName: "Th\u1EA7n Khi\xEAn B\u1EA5t Ho\u1EA1i"
+  Description: "Th\u1EA7n Khi\xEAn B\u1EA5t Ho\u1EA1i (Legendary) cho Paladin. Sai class ch\u1EC9 nh\u1EADn +33 HP."
+  WeaponType: 3
+  RequiredClass: 4
+  Rarity: 3
+  Icon: {fileID: 21300000, guid: c094784854373ad41b4ccba59d4b5162, type: 3}
+  HpBonus: 33
+  AttackBonus: 14
+  DefenseBonus: 10
+  ManaBonus: 0
+  CritChanceBonus: 0.06
+  SpecialEffect: 4
+  SpecialValue: 9
+  CustomBuyPrice: 0

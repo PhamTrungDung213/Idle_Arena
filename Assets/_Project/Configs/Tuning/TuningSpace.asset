@@ -1,0 +1,375 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e03e50412ee1e40ab04e8c41b34d3a, type: 3}
+  m_Name: TuningSpace
+  m_EditorClassIdentifier: AIArena.Editor::AIArena.Tuning.TuningSpaceSO
+  Params:
+  - Key: Intent.TargetBiasScale
+    Group: 0
+    TargetKind: 0
+    AssetPath: Assets/_Project/Configs/AI/IntentConfig.asset
+    FieldPath: TargetBiasScale
+    ModifierId: 
+    EffectIndex: 0
+    Min: 6
+    Max: 18
+    DefaultValue: 12
+    IsInteger: 0
+    Enabled: 1
+  - Key: Intent.MaxIntentInfluence
+    Group: 0
+    TargetKind: 0
+    AssetPath: Assets/_Project/Configs/AI/IntentConfig.asset
+    FieldPath: MaxIntentInfluence
+    ModifierId: 
+    EffectIndex: 0
+    Min: 8
+    Max: 20
+    DefaultValue: 14
+    IsInteger: 0
+    Enabled: 1
+  - Key: Intent.IntentDecayPerTurn
+    Group: 0
+    TargetKind: 0
+    AssetPath: Assets/_Project/Configs/AI/IntentConfig.asset
+    FieldPath: IntentDecayPerTurn
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.03
+    Max: 0.16
+    DefaultValue: 0.08
+    IsInteger: 0
+    Enabled: 1
+  - Key: Intent.AggressionBiasScale
+    Group: 0
+    TargetKind: 0
+    AssetPath: Assets/_Project/Configs/AI/IntentConfig.asset
+    FieldPath: AggressionBiasScale
+    ModifierId: 
+    EffectIndex: 0
+    Min: 2
+    Max: 10
+    DefaultValue: 5.5
+    IsInteger: 0
+    Enabled: 1
+  - Key: Intent.CautionBiasScale
+    Group: 0
+    TargetKind: 0
+    AssetPath: Assets/_Project/Configs/AI/IntentConfig.asset
+    FieldPath: CautionBiasScale
+    ModifierId: 
+    EffectIndex: 0
+    Min: 2
+    Max: 10
+    DefaultValue: 6.5
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.AcceptThreshold
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: AcceptThreshold
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.12
+    Max: 0.85
+    DefaultValue: 0.78
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.BackstabBonusPercent
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: BackstabBonusPercent
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.12
+    Max: 0.4
+    DefaultValue: 0.25
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.FocusFireBonusPercent
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: FocusFireBonusPercent
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.04
+    Max: 0.18
+    DefaultValue: 0.08
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.PactTargetPenalty
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: PactTargetPenalty
+    ModifierId: 
+    EffectIndex: 0
+    Min: 6
+    Max: 22
+    DefaultValue: 11
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.WantedTargetBonus
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: WantedTargetBonus
+    ModifierId: 
+    EffectIndex: 0
+    Min: 4
+    Max: 18
+    DefaultValue: 8
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.BetrayalThresholdBias
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: BetrayalThresholdBias
+    ModifierId: 
+    EffectIndex: 0
+    Min: -8
+    Max: 10
+    DefaultValue: 0.5
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.TrustBetrayalVictimDelta
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: TrustBetrayalVictimDelta
+    ModifierId: 
+    EffectIndex: 0
+    Min: -1.2
+    Max: -0.45
+    DefaultValue: -1
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.TrustBetrayalWitnessDelta
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: TrustBetrayalWitnessDelta
+    ModifierId: 
+    EffectIndex: 0
+    Min: -0.6
+    Max: -0.1
+    DefaultValue: -0.4
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.TrustHonoredDelta
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: TrustHonoredDelta
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.08
+    Max: 0.35
+    DefaultValue: 0.15
+    IsInteger: 0
+    Enabled: 1
+  - Key: Diplomacy.WantedKillRewardCoin
+    Group: 1
+    TargetKind: 1
+    AssetPath: Assets/_Project/Configs/AI/DiplomacyConfig.asset
+    FieldPath: WantedKillRewardCoin
+    ModifierId: 
+    EffectIndex: 0
+    Min: 4
+    Max: 14
+    DefaultValue: 8
+    IsInteger: 1
+    Enabled: 1
+  - Key: OpponentModel.MaxModelInfluence
+    Group: 2
+    TargetKind: 2
+    AssetPath: Assets/_Project/Configs/AI/OpponentModelConfig.asset
+    FieldPath: MaxModelInfluence
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.1
+    Max: 0.3
+    DefaultValue: 0.2
+    IsInteger: 0
+    Enabled: 1
+  - Key: OpponentModel.ModelDecayPerHiep
+    Group: 2
+    TargetKind: 2
+    AssetPath: Assets/_Project/Configs/AI/OpponentModelConfig.asset
+    FieldPath: ModelDecayPerHiep
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.9
+    Max: 0.99
+    DefaultValue: 0.97
+    IsInteger: 0
+    Enabled: 1
+  - Key: OpponentModel.ConfidenceK
+    Group: 2
+    TargetKind: 2
+    AssetPath: Assets/_Project/Configs/AI/OpponentModelConfig.asset
+    FieldPath: ConfidenceK
+    ModifierId: 
+    EffectIndex: 0
+    Min: 3
+    Max: 14
+    DefaultValue: 6
+    IsInteger: 0
+    Enabled: 1
+  - Key: OpponentModel.MinConfidenceToAct
+    Group: 2
+    TargetKind: 2
+    AssetPath: Assets/_Project/Configs/AI/OpponentModelConfig.asset
+    FieldPath: MinConfidenceToAct
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.12
+    Max: 0.45
+    DefaultValue: 0.22
+    IsInteger: 0
+    Enabled: 1
+  - Key: OpponentModel.AvoidGrudgerWeight
+    Group: 2
+    TargetKind: 2
+    AssetPath: Assets/_Project/Configs/AI/OpponentModelConfig.asset
+    FieldPath: AvoidGrudgerWeight
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.6
+    Max: 2
+    DefaultValue: 1.45
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Bip.Aggressiveness
+    Group: 3
+    TargetKind: 3
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_0_Bip.asset
+    FieldPath: Aggressiveness
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.2
+    Max: 0.5
+    DefaultValue: 0.35
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Bip.Deception
+    Group: 3
+    TargetKind: 3
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_0_Bip.asset
+    FieldPath: DeceptionTendency
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.1
+    Max: 0.35
+    DefaultValue: 0.18
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Coc.Aggressiveness
+    Group: 3
+    TargetKind: 4
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_1_Coc.asset
+    FieldPath: Aggressiveness
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.72
+    Max: 0.98
+    DefaultValue: 0.92
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Coc.Deception
+    Group: 3
+    TargetKind: 4
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_1_Coc.asset
+    FieldPath: DeceptionTendency
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.15
+    Max: 0.48
+    DefaultValue: 0.3
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Muu.Aggressiveness
+    Group: 3
+    TargetKind: 5
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_2_Muu.asset
+    FieldPath: Aggressiveness
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.45
+    Max: 0.75
+    DefaultValue: 0.6
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Muu.Deception
+    Group: 3
+    TargetKind: 5
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_2_Muu.asset
+    FieldPath: DeceptionTendency
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.68
+    Max: 0.96
+    DefaultValue: 0.86
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Keo.Aggressiveness
+    Group: 3
+    TargetKind: 6
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_3_Keo.asset
+    FieldPath: Aggressiveness
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.38
+    Max: 0.68
+    DefaultValue: 0.52
+    IsInteger: 0
+    Enabled: 1
+  - Key: Personality.Keo.Deception
+    Group: 3
+    TargetKind: 6
+    AssetPath: Assets/_Project/Configs/AI/Personalities/AI_3_Keo.asset
+    FieldPath: DeceptionTendency
+    ModifierId: 
+    EffectIndex: 0
+    Min: 0.5
+    Max: 0.82
+    DefaultValue: 0.68
+    IsInteger: 0
+    Enabled: 1
+  - Key: Season.Extreme.CritDamageMult
+    Group: 4
+    TargetKind: 7
+    AssetPath: Assets/_Project/Configs/Seasons/season_extreme.asset
+    FieldPath: Effects[1].Value
+    ModifierId: season_extreme
+    EffectIndex: 1
+    Min: 1.12
+    Max: 1.4
+    DefaultValue: 1.25
+    IsInteger: 0
+    Enabled: 1
+  - Key: Season.Treachery.BackstabMult
+    Group: 4
+    TargetKind: 7
+    AssetPath: Assets/_Project/Configs/Seasons/season_treachery.asset
+    FieldPath: Effects[0].Value
+    ModifierId: season_treachery
+    EffectIndex: 0
+    Min: 1.2
+    Max: 1.8
+    DefaultValue: 1.5
+    IsInteger: 0
+    Enabled: 1

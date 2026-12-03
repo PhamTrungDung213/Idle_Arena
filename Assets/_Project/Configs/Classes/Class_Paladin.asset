@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51d71fdd387c55a4693370c449cd48e6, type: 3}
+  m_Name: Class_Paladin
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HeroClassConfig
+  ClassType: 4
+  DisplayName: "Hi\u1EC7p S\u0129"
+  Description: "V\u1EC7 th\u1EA7n ph\u1EA3n c\xF4ng chi\u1EBFn thu\u1EADt. D\u1EF1ng Khi\xEAn Th\xE1nh 3 v\xF2ng (n\u1ED5 100% l\xEAn k\u1EBB \u0111\xE1nh Khi\xEAn, 45% d\u01B0 ch\u1EA5n ng\u01B0\u1EDDi n\xE9) + chi\xEAu \u0110\u1EADp Khi\xEAn gi\u1EA3m C\xF4ng/Ch\xED M\u1EA1ng v\xE0 ng\u1EAFt Combo Ph\xE1p S\u01B0."
+  PreferredWeaponType: 3
+  ClassAccentColor: {r: 0.96, g: 0.8, b: 0.28, a: 1}
+  HeroSprite: {fileID: 4921413431587358960, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+  PortraitSprite: {fileID: 21300000, guid: 3819949b1f164854aaf28dcd0751c6d5, type: 3}
+  ClassIcon: {fileID: 0}
+  AnimationSet: {fileID: 11400000, guid: 2c88b27609820004e880a6b44fbdc3ec, type: 2}
+  HeroPrefab: {fileID: 7712711886722651308, guid: 3150a6865bf82d34898ef376d37b313e, type: 3}
+  MaxHp: 144
+  BaseAttack: 15
+  BaseDefense: 8
+  MaxMana: 0
+  ManaRegenPerTurn: 0
+  BasicAttackManaGain: 0
+  WarriorLifestealRatio: 0.25
+  WarriorMissingHpDamagePerPercent: 0.008
+  WarriorBerserkHpThreshold: 0.5
+  WarriorBerserkDamageReduction: 0.15
+  WarriorSplitAttackDamageRatio: 0.65
+  WarriorShieldBreakerCooldown: 2
+  WarriorShieldBreakerMultiplier: 1.45
+  WarriorShieldBreakerArmorPierce: 0.5
+  WarriorShieldBreakerShieldShred: 0.4
+  WarriorArmorBreakPercent: 0.35
+  WarriorArmorBreakTurns: 2
+  FireManaCost: 25
+  FireCooldown: 2
+  FireDamageMultiplier: 1.55
+  FireBurnDamagePerTurn: 7
+  FireBurnAtkScaling: 0.22
+  FireBurnTurns: 2
+  WaterManaCost: 25
+  WaterCooldown: 2
+  WaterDamageMultiplier: 1.3
+  WaterAttackDebuffPercent: 0.2
+  WaterDebuffTurns: 2
+  WaterSynergyManaGain: 12
+  LightningManaCost: 30
+  LightningCooldown: 3
+  LightningDamageMultiplier: 1.7
+  LightningArmorPierce: 0.5
+  LightningVsShieldBonus: 0.25
+  MageHealManaCost: 35
+  MageHealCooldown: 1
+  MageHealAmount: 28
+  MageHealMaxHpPercent: 0.12
+  MageMaxSkillsPerTurn: 2
+  MageMultiCastDelaySeconds: 1
+  MageVaporizeBonusPercent: 0.15
+  MageElectroChargeSplashRatio: 0.3
+  MageOverloadBurnDetonateMult: 1.15
+  MageArcaneWardDrPercent: 0.1
+  MageArcaneWardManaThreshold: 0.35
+  StaffTierManaRegenBonus: 01000000020000000400000005000000i
+  Combo2SpellDamageBonus: 1.45
+  Combo3SpellDamageBonus: 2.15
+  ArcherMultiShotTargets: 3
+  ArcherMultiShotDamageMultiplier: 0.72
+  ArcherSnipeDamageMultiplier: 1.85
+  ArcherSnipeCooldown: 1
+  ArcherBonusCritChance: 0.2
+  ArcherMarkedShotCooldown: 2
+  ArcherMarkedShotMultiplier: 1.25
+  ArcherMarkBonusDamagePercent: 0.2
+  ArcherMarkTurns: 2
+  PaladinShieldDurationRounds: 3
+  PaladinShieldCooldown: 2
+  PaladinShieldDamageReduction: 0.3
+  PaladinShieldDetonationMultiplier: 0.75
+  PaladinNonAttackerDetonationRatio: 0.45
+  PaladinShieldBashCooldown: 2
+  PaladinShieldBashAtkMultiplier: 1.25
+  PaladinShieldBashDefMultiplier: 0.55
+  PaladinShieldBashDebuffPercent: 0.2
+  PaladinHealAmount: 0
+  PaladinHealCooldown: 0

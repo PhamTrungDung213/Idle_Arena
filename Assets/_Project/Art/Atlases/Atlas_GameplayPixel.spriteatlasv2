@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!612988286 &1
+SpriteAtlasAsset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 2
+  m_MasterAtlas: {fileID: 0}
+  m_ImporterData:
+    packables:
+    - {fileID: 21300000, guid: 62c6b0bc7ffb73a4d8bfbbbb46287940, type: 3}
+    - {fileID: 21300000, guid: ca531aac87ca3c7418297ac8b7cc0a04, type: 3}
+    - {fileID: 21300000, guid: 6e628b7566c2e414d99fc537ebde7497, type: 3}
+    - {fileID: 21300000, guid: 441c26523da6a344c9f436a4e9b3d149, type: 3}
+    - {fileID: 21300000, guid: d077ebc557eacba40bdf2f18158c098e, type: 3}
+    - {fileID: 21300000, guid: a5745c052774e754bb7f9a1df95c6da8, type: 3}
+    - {fileID: 21300000, guid: 8b80b910321579d41a07a358a7821983, type: 3}
+    - {fileID: 21300000, guid: ae3bdda08d41b334aa5313bc8fa3b327, type: 3}
+    - {fileID: 21300000, guid: 5bb99cd5fc1efde4983f5c9a874a4717, type: 3}
+    - {fileID: 21300000, guid: 32834b0346aed874caf3fd348290c5e1, type: 3}
+    - {fileID: 21300000, guid: 7a8f16879738feb40977fccf1c3aa48d, type: 3}
+    - {fileID: 21300000, guid: 87a33369a9246da4cbf3e0cbc810f301, type: 3}
+    - {fileID: 21300000, guid: 8ca2f3add3740ea4ca314124b88c582b, type: 3}
+    - {fileID: 21300000, guid: 066c46de890106d4b910ee1044b6c136, type: 3}
+    - {fileID: 21300000, guid: 0a9594f3ad08fcb42b9192a42bb3a051, type: 3}
+    - {fileID: 21300000, guid: 25865e06c2bdc424baa6ba9bb8dcaa16, type: 3}
+    - {fileID: 21300000, guid: 95c6cf2876dfc02428dc9ea706a5301c, type: 3}
+    - {fileID: 21300000, guid: c0678e2482b632d4cafefb85a4c2d9e1, type: 3}
+    - {fileID: 21300000, guid: e5021de46a4d81449b9013e1398ece03, type: 3}
+    - {fileID: 6136108176805211945, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: 4702130304808524015, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: -478525804004836938, guid: 086f11561faa73c42b10a00145d01190, type: 3}
+    - {fileID: 7257567913506708742, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: 552649820594696503, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: 21300000, guid: dc0ae53a8871e054c817c148f60cef6d, type: 3}
+    - {fileID: 21300000, guid: ee1c3ad461f0d834095bc26fdf798b8b, type: 3}
+    - {fileID: 21300000, guid: e60d71f85bd8cdc4f87323935345b86f, type: 3}
+    - {fileID: 21300000, guid: 5ed28c2d73d540c468af4e936d90025b, type: 3}
+    - {fileID: -9405163499678012, guid: b27d689617405b3469047036ec5d3d5d, type: 3}
+    - {fileID: 1212429204223640244, guid: 40adf16c7849afb4f843c435307ebfd8, type: 3}
+    - {fileID: -643184892905196733, guid: 2040f717358564b4a8e611b4ea52362c, type: 3}
+    - {fileID: -6657997426889672124, guid: bd5dcf191dfaf904c8166637f9fc5795, type: 3}
+    - {fileID: -524979013134692520, guid: b687fb940d4a4ad4c991bce1e50bdc06, type: 3}
+    - {fileID: -7409712791468449616, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: -4302288999124452890, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: -5905043697286973898, guid: 3fd53ba9cdeddd64bb0948e1b55dde6a, type: 3}
+    - {fileID: 4921413431587358960, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: 3643543197873046380, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: 21300000, guid: 9524f21795fe1f743bd5bc313d89ca62, type: 3}
+    - {fileID: 21300000, guid: 09c3514f59d63dd40987317be234942c, type: 3}
+    - {fileID: 21300000, guid: 3819949b1f164854aaf28dcd0751c6d5, type: 3}
+    - {fileID: 21300000, guid: d98c8e0f86e9cd741980c5a5b3487fe8, type: 3}
+    - {fileID: -4300964748288289610, guid: 0b90b65ed16540e43a93878a643eccca, type: 3}
+    - {fileID: -1097431632310897903, guid: f137f94f120aa7a4eac463218ecee72b, type: 3}
+    - {fileID: -1446483944003759541, guid: 1313d0b5a16e1b34d907bf544a4c9529, type: 3}
+    - {fileID: 7384290322352760091, guid: 80cabd535ff82e24eabfbc2527932efb, type: 3}
+    - {fileID: -6364222571028543707, guid: 1f4453cb2b1fcff49a4c670ba95f0ac6, type: 3}
+  m_IsVariant: 0
+  m_ScriptablePacker: {fileID: 0}

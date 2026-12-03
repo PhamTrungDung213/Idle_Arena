@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3207de69bbeb74f80e514d08d2419d, type: 3}
+  m_Name: AnimSet_Archer
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HeroAnimationSetSO
+  ClassType: 3
+  PortraitSprite: {fileID: 21300000, guid: 9524f21795fe1f743bd5bc313d89ca62, type: 3}
+  Idle:
+    ClipName: Archer_Idle
+    Loop: 1
+    Frames:
+    - {fileID: 7257567913506708742, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: -7989796299022447421, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: 7725435616784934678, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: -1293103732667120055, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: 427913027731640163, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    - {fileID: -9045297040117572726, guid: d1aa80073c19062498256975713da2a5, type: 3}
+    FrameDurationsSec:
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.145
+    - 0.165
+    Events: []
+  Attack:
+    ClipName: Archer_Attack
+    Loop: 0
+    Frames:
+    - {fileID: 6136108176805211945, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: 427712624260918572, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: 1737314231182387426, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: -8780558989607345827, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: -740172404461588457, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    - {fileID: 6693696585567518053, guid: c434d4a3c125a6048ac05b6e166d6969, type: 3}
+    FrameDurationsSec:
+    - 0.085
+    - 0.075
+    - 0.11
+    - 0.095
+    - 0.09
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Skill:
+    ClipName: Archer_Skill
+    Loop: 0
+    Frames:
+    - {fileID: 552649820594696503, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: 2315296767947270138, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: 5420743818008724685, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: -3964633686350253056, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: 2650106139187918877, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    - {fileID: -7181496265286250933, guid: 93d8a37951cc8c145bc40b7f93027823, type: 3}
+    FrameDurationsSec:
+    - 0.105
+    - 0.095
+    - 0.125
+    - 0.105
+    - 0.095
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Hurt:
+    ClipName: Archer_Hurt
+    Loop: 0
+    Frames:
+    - {fileID: -478525804004836938, guid: 086f11561faa73c42b10a00145d01190, type: 3}
+    - {fileID: 3862186923430921436, guid: 086f11561faa73c42b10a00145d01190, type: 3}
+    - {fileID: -6478236958460841348, guid: 086f11561faa73c42b10a00145d01190, type: 3}
+    - {fileID: 168584388, guid: 086f11561faa73c42b10a00145d01190, type: 3}
+    FrameDurationsSec:
+    - 0.07
+    - 0.095
+    - 0.085
+    - 0.09
+    Events: []
+  Death:
+    ClipName: Archer_Death
+    Loop: 0
+    Frames:
+    - {fileID: 4702130304808524015, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: -1473999947189047195, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: 7323168934915647415, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: -8103781296794115882, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: -2895719404603500696, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    - {fileID: 8730803778273642487, guid: 7a776612dccf3ef4eaa8d7a92dd717e8, type: 3}
+    FrameDurationsSec:
+    - 0.09
+    - 0.1
+    - 0.11
+    - 0.125
+    - 0.145
+    - 0.22
+    Events:
+    - FrameIndex: 4
+      EventName: land

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7890a3091da3ece488fb1dd3d8355915, type: 3}
+  m_Name: season_elemental_storm
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.RuleModifierSO
+  Id: season_elemental_storm
+  DisplayName: "M\xF9a B\xE3o Nguy\xEAn T\u1ED1"
+  Description: "S\xE1t th\u01B0\u01A1ng ph\u1EA3n \u1EE9ng nguy\xEAn t\u1ED1 \xD71.4, s\u1EE9c m\u1EA1nh nguy\xEAn t\u1ED1 Ph\xE1p S\u01B0 \xD71.07."
+  Icon: {fileID: 21300000, guid: 198ec0b88ffc77247840f437a2c9bee1, type: 3}
+  Category: 3
+  Tags: 5
+  IsRoundEvent: 0
+  BlocksEvents: 0
+  Enabled: 1
+  ClassPowerDelta:
+  - -0.02
+  - 0.06
+  - -0.02
+  - -0.02
+  ExclusiveWith: []
+  Effects:
+  - EffectType: 0
+    ClassFilter: 0
+    SourceFilter: 3
+    SkillFilter: 0
+    ApplyToAllSkills: 0
+    StatTarget: 0
+    DiplomacyTarget: 0
+    Op: 0
+    Value: 1.4
+    BoolValue: 0
+    RandomSkillPool: 
+  - EffectType: 0
+    ClassFilter: 2
+    SourceFilter: 0
+    SkillFilter: 0
+    ApplyToAllSkills: 0
+    StatTarget: 0
+    DiplomacyTarget: 0
+    Op: 0
+    Value: 1.07
+    BoolValue: 0
+    RandomSkillPool: 

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3207de69bbeb74f80e514d08d2419d, type: 3}
+  m_Name: AnimSet_Paladin
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.HeroAnimationSetSO
+  ClassType: 4
+  PortraitSprite: {fileID: 21300000, guid: 3819949b1f164854aaf28dcd0751c6d5, type: 3}
+  Idle:
+    ClipName: Paladin_Idle
+    Loop: 1
+    Frames:
+    - {fileID: 4921413431587358960, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: -8295442657351076111, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: -1225003252805771194, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: -149573631879776113, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: 6761300824329453255, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    - {fileID: -7144602006326705381, guid: d98ac9d39229a784fa38bcc12cb88264, type: 3}
+    FrameDurationsSec:
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.155
+    - 0.145
+    - 0.165
+    Events: []
+  Attack:
+    ClipName: Paladin_Attack
+    Loop: 0
+    Frames:
+    - {fileID: -7409712791468449616, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: -6986975801360255645, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: 5051062995574481726, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: -8971087486909739502, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: 858703627528894753, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    - {fileID: 7683182538229956820, guid: f55e87191cac95e4888d35174740bbf1, type: 3}
+    FrameDurationsSec:
+    - 0.085
+    - 0.075
+    - 0.11
+    - 0.095
+    - 0.09
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Skill:
+    ClipName: Paladin_Skill
+    Loop: 0
+    Frames:
+    - {fileID: 3643543197873046380, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: -4053387946183955705, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: 5711269697214072664, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: -1331486754874447851, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: -4848815580565705987, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    - {fileID: 4585276489347139913, guid: 2a56f6d887fff3342b14303c5f9a4374, type: 3}
+    FrameDurationsSec:
+    - 0.105
+    - 0.095
+    - 0.125
+    - 0.105
+    - 0.095
+    - 0.095
+    Events:
+    - FrameIndex: 2
+      EventName: hit
+  Hurt:
+    ClipName: Paladin_Hurt
+    Loop: 0
+    Frames:
+    - {fileID: -5905043697286973898, guid: 3fd53ba9cdeddd64bb0948e1b55dde6a, type: 3}
+    - {fileID: -3685088187915275605, guid: 3fd53ba9cdeddd64bb0948e1b55dde6a, type: 3}
+    - {fileID: -1616293100333334327, guid: 3fd53ba9cdeddd64bb0948e1b55dde6a, type: 3}
+    - {fileID: 1348935324, guid: 3fd53ba9cdeddd64bb0948e1b55dde6a, type: 3}
+    FrameDurationsSec:
+    - 0.07
+    - 0.095
+    - 0.085
+    - 0.09
+    Events: []
+  Death:
+    ClipName: Paladin_Death
+    Loop: 0
+    Frames:
+    - {fileID: -4302288999124452890, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: -8924043731924304587, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: 5685227861463993393, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: 1589535578360165026, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: 5392533947533121385, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    - {fileID: -7849923416415096735, guid: cbbb11f721f990041ab9957928af1c28, type: 3}
+    FrameDurationsSec:
+    - 0.09
+    - 0.1
+    - 0.11
+    - 0.125
+    - 0.145
+    - 0.22
+    Events:
+    - FrameIndex: 4
+      EventName: land

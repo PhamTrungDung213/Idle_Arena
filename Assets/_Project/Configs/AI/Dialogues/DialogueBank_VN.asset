@@ -1,0 +1,414 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4500f2b176b36d34f87bf7ea5c33bccd, type: 3}
+  m_Name: DialogueBank_VN
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.DialogueBankSO
+  Groups:
+  - Personality: 0
+    Intent: 1
+    IsMaskedPolite: 1
+    Lines:
+    - "H\u1EBF l\xF4 c\u1EA3 nh\xE0! M\xECnh ch\u1ECDn {class} cho vui v\u1EBB nh\xE9~"
+    - "Ch\xE0o m\u1ECDi ng\u01B0\u1EDDi! V\xE1n n\xE0y cho m\xECnh th\u1EED {class} nha!"
+    - "M\xECnh xin slot {class} tr\u01B0\u1EDBc nha c\u1EA3 ph\xF2ng \u01A1i!"
+  - Personality: 0
+    Intent: 1
+    IsMaskedPolite: 0
+    Lines:
+    - "C\u01B0\u1EDDi l\xEAn n\xE0o, m\xECnh l\u1EA1i \xF4m {class} \u0111i g\xF5 \u0111\u1EA7u t\u1EEBng b\u1EA1n \u0111\xE2y!"
+    - "{class} c\u1EE7a m\xECnh nh\xE9, \u0111\u1EE5ng v\xF4 l\xE0 m\xECnh h\u1EBFt hi\u1EC1n \u0111\xE2u haha!"
+    - "V\xE1n n\xE0y m\xECnh gi\u1EEF {class}, nh\u1EDB n\u01B0\u01A1ng tay ch\xFAt nha~"
+  - Personality: 0
+    Intent: 2
+    IsMaskedPolite: 1
+    Lines:
+    - "{target} \u01A1i nh\u01B0\u1EDDng m\xECnh {class} \u0111i, v\xE1n sau m\xECnh \u0111\u1ED5i \u0111\u1ED3 \u0111\u1EB9p cho!"
+    - "\u0110\u1EEBng tr\xF9ng t\u01B0\u1EDBng t\u1ED9i nghi\u1EC7p c\u1EA3 hai {target} \u01A1i, \u0111\u1ED5i con kh\xE1c nh\xE9~"
+    - "Th\xF4i m\xE0 {target}, nh\u01B0\u1EDDng m\xECnh {class} l\u1EA7n n\xE0y \u0111i r\u1ED3i m\xECnh tr\u1EA3 l\u1EC5!"
+  - Personality: 0
+    Intent: 3
+    IsMaskedPolite: 0
+    Lines:
+    - "M\xECnh hi\u1EC1n ch\u1EE9 kh\xF4ng d\u1EC5 b\u1EAFt n\u1EA1t \u0111\xE2u {target}, {class} n\xE0y m\xECnh kh\xF4ng nh\u1EA3!"
+    - "\u0110\u1EEBng \xE9p m\xECnh ph\u1EA3i c\u0103ng nh\xE9 {target}, m\xECnh gi\u1EEF c\u1EE9ng {class} \u0111\u1EA5y!"
+  - Personality: 0
+    Intent: 4
+    IsMaskedPolite: 1
+    Lines:
+    - "H\xEC th\xF4i \u0111\u1EC3 m\xECnh sang {class} cho c\u1EA3 ph\xF2ng h\xF2a thu\u1EADn nha!"
+    - "Ok ok m\xECnh nh\u01B0\u1EDDng li\u1EC1n, sang {class} ch\u01A1i c\u0169ng vui!"
+    - "Th\xF4i d\u0129 h\xF2a vi qu\xFD, m\xECnh chuy\u1EC3n sang {class} v\u1EADy~"
+  - Personality: 0
+    Intent: 5
+    IsMaskedPolite: 1
+    Lines:
+    - "{target} \u01A1i m\xECnh nh\u1EB7t \u0111\u01B0\u1EE3c {weapon} ({rarity}), b\u1EA1n c\xF3 mu\u1ED1n \u0111\u1ED5i kh\xF4ng?"
+    - "Trao \u0111\u1ED5i h\u1EEFu ngh\u1ECB nh\xE9 {target}, m\xECnh \u0111\u01B0a {weapon} ({rarity}) n\xE8!"
+    - "{target} xem th\u1EED c\xE2y {weapon} ({rarity}) n\xE0y \u0111i, h\u1EE3p v\u1EDBi b\u1EA1n l\u1EAFm \u0111\xF3!"
+  - Personality: 0
+    Intent: 6
+    IsMaskedPolite: 0
+    Lines:
+    - "Th\u1EC1 lu\xF4n {target}, c\xE2y {weapon} n\xE0y chu\u1EA9n {claimedRarity} c\u1EF1c x\u1ECBn, tin b\u1EA1n th\xE2n \u0111i!"
+    - "Ch\u1EC9 ri\xEAng {target} m\u1EDBi \u0111\u1EC3 gi\xE1 h\u1EDDi c\xE2y {weapon} ({claimedRarity}) n\xE0y \u0111\xF3!"
+  - Personality: 0
+    Intent: 8
+    IsMaskedPolite: 1
+    Lines:
+    - "Ch\u1ED1t \u0111\u01A1n li\u1EC1n {target}! H\u1EE3p t\xE1c vui v\u1EBB nh\xE9~"
+    - "Ok lu\xF4n {target}, \u0111\u1ED5i th\u1EBF n\xE0y c\u1EA3 hai c\xF9ng c\xF3 l\u1EE3i!"
+    - "C\u1EA3m \u01A1n {target} nha, \u0111\u1EC3 m\xECnh \u0111eo th\u1EED ngay!"
+  - Personality: 0
+    Intent: 9
+    IsMaskedPolite: 1
+    Lines:
+    - "Ui ti\u1EBFc qu\xE1 {target} \u01A1i, k\xE8o n\xE0y m\xECnh h\u01A1i thi\u1EC7t n\xEAn th\xF4i nha~"
+    - "H\u1EB9n {target} hi\u1EC7p sau nh\xE9, m\xF3n n\xE0y m\xECnh c\u1EA7n gi\u1EEF l\u1EA1i m\u1EA5t r\u1ED3i!"
+    - "Xin l\u1ED7i {target} nha, l\u1EA7n n\xE0y m\xECnh ch\u01B0a \u0111\u1ED5i \u0111\u01B0\u1EE3c \u0111\xE2u!"
+  - Personality: 0
+    Intent: 7
+    IsMaskedPolite: 0
+    Lines:
+    - "\u01A0 k\xECa {target}, b\u1EA1n \u0111\u1ECBnh g\xE0i m\xECnh \u0111\u1EA5y \xE0? H\u1EBFt vui r\u1ED3i nha!"
+    - "T\u01B0\u1EDFng m\xECnh d\u1EC5 tin ng\u01B0\u1EDDi n\xEAn \u0111\u01B0a k\xE8o b\u1EABy h\u1EA3 {target}? Kh\xF4ng c\xF3 c\u1EEDa \u0111\xE2u!"
+  - Personality: 0
+    Intent: 11
+    IsMaskedPolite: 1
+    Lines:
+    - "\xC1i ch\xE0 xin l\u1ED7i {target} tr\u01B0\u1EDBc nha, \u0111\xF2n n\xE0y h\u01A1i \u0111au x\xEDu!"
+    - "Ch\u01A1i vui l\xE0 ch\xEDnh nha {target} \u01A1i, nh\u1EADn chi\xEAu n\xE8~"
+    - "Cho m\xECnh xin nh\u1EB9 ch\xFAt m\xE1u nha {target}!"
+  - Personality: 0
+    Intent: 11
+    IsMaskedPolite: 0
+    Lines:
+    - "C\u01B0\u1EDDi nh\u1EB9 m\u1ED9t c\xE1i r\u1ED3i ti\u1EC5n {target} l\xEAn b\u1EA3ng \u0111\u1EBFm s\u1ED1 nha!"
+    - "Ng\u1EE1 m\xECnh hi\u1EC1n d\u1EC5 b\u1EAFt n\u1EA1t h\u1EA3 {target}? \u0102n \u0111\xF2n \u0111i!"
+    - "\u0110\u1EEBng tr\xE1ch m\xECnh nha {target}, t\u1EDBi l\u01B0\u1EE3t m\xECnh tr\u1EA3 l\u1EC5 r\u1ED3i!"
+  - Personality: 0
+    Intent: 13
+    IsMaskedPolite: 0
+    Lines:
+    - "\u1ED0i gi\u1EDDi \u01A1i sao ai c\u0169ng nh\u1EAFm m\xECnh th\u1EBF n\xE0y?! C\u1EE9u v\u1EDBi!"
+    - "B\xECnh t\u0129nh m\u1EA5y b\u1EA1n \u01A1i, m\xE1u m\xECnh m\u1ECFng d\xEDnh r\u1ED3i \u0111\u1EEBng d\u1ED3n n\u1EEFa!"
+    - "Hu hu \u0111au qu\xE1 \u0111i m\u1EA5t, tha cho m\xECnh m\u1ED9t l\u01B0\u1EE3t \u0111i m\xE0!"
+  - Personality: 0
+    Intent: 12
+    IsMaskedPolite: 1
+    Lines:
+    - "N\xE0y m\u1ECDi ng\u01B0\u1EDDi \u01A1i, {target} s\u1EAFp th\u1EAFng t\u1EDBi {wins} hi\u1EC7p r\u1ED3i, m\xECnh h\u1EE3p s\u1EE9c c\u1EA3n l\u1EA1i \u0111i!"
+    - "\u0110\u1EEBng \u0111\xE1nh nhau v\u1ED9i, d\u1ED3n l\u1EF1c ch\u1EB7n {target} tr\u01B0\u1EDBc k\u1EBBo h\u1EBFt c\u01A1 h\u1ED9i \u0111\xF3!"
+  - Personality: 0
+    Intent: 15
+    IsMaskedPolite: 0
+    Lines:
+    - "Hihi +{vcoin} VCoin v\xE0o v\xED! Ai b\u1EA3o h\xF2a \u0111\u1ED3ng l\xE0 kh\xF4ng bi\u1EBFt l\u1EADt k\xE8o n\xE0o~"
+    - "Tuy\u1EC7t v\u1EDDi \xF4ng m\u1EB7t tr\u1EDDi! +{vcoin} VCoin g\u1ECDn gh\u1EBD, c\u1EA3m \u01A1n c\u1EA3 ph\xF2ng nh\xE9!"
+    - "Ch\u01A1i vui m\xE0 v\u1EABn \u0111\u1EE9ng nh\u1EA5t! +{vcoin} VCoin b\u1ECF t\xFAi n\xE8~"
+  - Personality: 0
+    Intent: 16
+    IsMaskedPolite: 1
+    Lines:
+    - "Ch\xFAc m\u1EEBng {target} nha, v\xF2ng sau t\u1EDBi l\u01B0\u1EE3t m\xECnh l\u1EADt k\xE8o \u0111\xF3~"
+    - "\xC1i ch\xE0 {target} \u0111\xE1nh hay qu\xE1, v\xF2ng sau m\xECnh kh\xF4ng nh\u01B0\u1EDDng n\u1EEFa \u0111\xE2u!"
+    - "X\xE9m ch\xFAt n\u1EEFa l\xE0 m\xECnh \u0103n r\u1ED3i! V\xF2ng t\u1EDBi nh\u1EDB coi ch\u1EEBng m\xECnh nha {target}!"
+  - Personality: 1
+    Intent: 1
+    IsMaskedPolite: 1
+    Lines:
+    - "T\xF4i l\u1EA5y {class} nh\xE9, hy v\u1ECDng kh\xF4ng ai ch\u1ECDn tr\xF9ng."
+    - "V\xE1n n\xE0y t\xF4i \u0111i {class}, m\u1ECDi ng\u01B0\u1EDDi ch\u1ECDn con kh\xE1c \u0111i."
+    - "T\xF4i ch\u1ED1t {class} tr\u01B0\u1EDBc, \u0111\u1EEBng \u0111\u1EC3 m\u1EA5t th\u1EDDi gian."
+  - Personality: 1
+    Intent: 1
+    IsMaskedPolite: 0
+    Lines:
+    - "Tr\xE1nh h\u1EBFt ra! {class} l\xE0 c\u1EE7a t\xF4i, \u0111\u1EE9a n\xE0o gi\xE0nh t\xF4i kh\xF4 m\xE1u lu\xF4n!"
+    - "Kh\xF3a c\u1EE9ng {class}! Th\xE1ch \u0111\u1EE9a n\xE0o d\xE1m tr\xF9ng!"
+    - "T\xF4i \xF4m {class} r\u1ED3i \u0111\u1EA5y, th\xEDch th\xEC v\xE0o m\xE0 tranh!"
+  - Personality: 1
+    Intent: 2
+    IsMaskedPolite: 1
+    Lines:
+    - "N\xE0y {target}, \u0111\u1ED5i sang con kh\xE1c \u0111i cho \u0111\u1EE1 phi\u1EC1n c\u1EA3 hai!"
+    - "{target}, t\xF4i \u0111ang n\xF3ng m\xE1u mu\u1ED1n \u0111\xE1nh {class}, b\u1EA1n nh\u01B0\u1EDDng ch\xFAt \u0111i!"
+  - Personality: 1
+    Intent: 3
+    IsMaskedPolite: 0
+    Lines:
+    - "N\xE0y {target}, nh\u1EA3 {class} ra ngay! Kh\xF4ng th\xEC c\u1EA3 hai c\xF9ng ngh\u1EC9 Hi\u1EC7p 1 lu\xF4n!"
+    - "L\xEC th\u1EBF {target}?! T\xF4i th\xE0 b\u1ECB lo\u1EA1i ch\u1EE9 kh\xF4ng \u0111\u1ED5i \u0111\xE2u \u0111\u1EA5y!"
+    - "\u0110\u1EEBng th\u1EED \u0111\u1ED9 l\xEC c\u1EE7a t\xF4i {target}! \u0110\u1ED5i t\u01B0\u1EDBng ngay tr\u01B0\u1EDBc khi h\u1EBFt gi\u1EDD!"
+  - Personality: 1
+    Intent: 4
+    IsMaskedPolite: 0
+    Lines:
+    - "B\u1EF1c m\xECnh th\u1EADt! Th\xF4i t\xF4i sang {class}, v\xE0o tr\u1EADn t\xF4i g\xF5 b\u1EA1n \u0111\u1EA7u ti\xEAn {target}!"
+    - "Nh\u01B0\u1EDDng \u0111\u1EA5y {target}, \u0111\u1EEBng t\u01B0\u1EDFng th\u1EAFng! Sang {class} t\xF4i v\u1EABn \u0111\u1EA5m n\xE1t s\xE2n!"
+  - Personality: 1
+    Intent: 5
+    IsMaskedPolite: 0
+    Lines:
+    - "N\xE0y {target}, c\u1EA7m {weapon} ({rarity}) r\u1ED3i \u0111\u01B0a \u0111\u1ED3 c\u1EE7a b\u1EA1n \u0111\xE2y, nhanh g\u1ECDn!"
+    - "{target}, \u0111\u1ED5i {weapon} ({rarity}) kh\xF4ng? \u0110\u1EEBng c\xF3 l\u1EC1 m\u1EC1!"
+  - Personality: 1
+    Intent: 6
+    IsMaskedPolite: 0
+    Lines:
+    - "Tin t\xF4i \u0111i {target}, c\xE2y {weapon} n\xE0y chu\u1EA9n {claimedRarity} x\u1ECBn \u0111\xE9t, \u0111\u1ED5i l\u1EB9!"
+    - "H\xE0ng {claimedRarity} \u0111\u1EA5y {target}, {weapon} n\xE0y b\u1ECF l\u1EE1 \u0111\u1EEBng ti\u1EBFc!"
+  - Personality: 1
+    Intent: 8
+    IsMaskedPolite: 0
+    Lines:
+    - "\u0110\u01B0\u1EE3c! \u0110\u1ED5i l\u1EB9 c\xF2n v\xE0o \u0111\u1EADp nhau {target}!"
+    - "Ch\u1ED1t k\xE8o {target}! Mong l\xE0 \u0111\u1ED3 d\xF9ng ra h\u1ED3n \u0111\u1EA5y!"
+  - Personality: 1
+    Intent: 9
+    IsMaskedPolite: 0
+    Lines:
+    - "K\xE8o ch\xE1n \u1ED1m {target}! Gi\u1EEF l\u1EA1i t\u1EF1 d\xF9ng cho kh\u1ECFe!"
+    - "Kh\xF4ng \u0111\u1ED5i g\xEC h\u1EBFt {target}, m\u1EA5t th\u1EDDi gian qu\xE1 \u0111i!"
+  - Personality: 1
+    Intent: 7
+    IsMaskedPolite: 0
+    Lines:
+    - "\u0110\u1ED3 r\xE1c th\u1EBF kia m\xE0 c\u0169ng v\xE1c m\u1EB7t sang g\u1EA1 \u0111\u1ED5i \xE0 {target}?! Bi\u1EBFn ngay!"
+    - "\u0110\u1ECBnh \xFAp b\xF4 t\xF4i h\u1EA3 {target}? T\u01B0\u1EDFng t\xF4i d\u1EC5 l\u1EEBa l\u1EAFm sao?!"
+    - "L\xE1o th\u1EADt {target}, \u0111\u01B0a k\xE8o l\u1EEBa \u0111\u1EA3o ra tr\u01B0\u1EDBc m\u1EB7t t\xF4i \xE0?!"
+  - Personality: 1
+    Intent: 11
+    IsMaskedPolite: 0
+    Lines:
+    - "\u0110\u1EE9ng y\xEAn \u0111\xF3 {target}! T\xF4i b\u0103m n\xE1t b\u1EA1n ngay l\u01B0\u1EE3t n\xE0y!"
+    - "N\xE3y d\xE1m c\xE0 kh\u1ECBa t\xF4i h\u1EA3 {target}? \u0102n tr\u1ECDn dame \u0111i!"
+    - "T\u1EDBi s\u1ED1 r\u1ED3i {target}! \u0110\u1EE1 n\u1ED5i c\xFA n\xE0y kh\xF4ng?!"
+  - Personality: 1
+    Intent: 13
+    IsMaskedPolite: 0
+    Lines:
+    - "Khoan!! Sao c\u1EA3 \u0111\xE1m quay sang \u0111\u1EA5m m\u1ED7i t\xF4i th\u1EBF n\xE0y?!"
+    - "\u0110au v\xE3i ch\u01B0\u1EDFng! \u0110\u1EEBng d\u1ED3n t\xF4i n\u1EEFa m\u1EA5y \xF4ng n\u1ED9i!"
+    - "Ch\u01A1i h\u1ED9i \u0111\u1ED3ng \xE0?! C\xF3 ngon th\xEC ra \u0111\u1EA5u tay \u0111\xF4i xem n\xE0o!"
+  - Personality: 1
+    Intent: 12
+    IsMaskedPolite: 0
+    Lines:
+    - "N\xE0y, {target} s\u1EAFp \u0103n {wins} hi\u1EC7p r\u1ED3i! \u0110\u1EADp n\xF3 tr\u01B0\u1EDBc xong t\xF4i v\u1EDBi b\u1EA1n t\xEDnh sau!"
+    - "Khoan \u0111\xE1nh t\xF4i, quay sang b\u0103m {target} tr\u01B0\u1EDBc k\u1EBBo n\xF3 th\u1EAFng tr\u1EAFng b\xE2y gi\u1EDD!"
+  - Personality: 1
+    Intent: 15
+    IsMaskedPolite: 0
+    Lines:
+    - "Haha th\u1EA5y s\u1EE9c m\u1EA1nh ch\u01B0a?! +{vcoin} VCoin x\u1EE9ng \u0111\xE1ng v\u1EC1 tay k\u1EBB m\u1EA1nh nh\u1EA5t!"
+    - "\u0110\xE8 b\u1EB9p c\u1EA3 ph\xF2ng! +{vcoin} VCoin v\xE0o t\xFAi, \u0111\u1EE9a n\xE0o ph\u1EE5c ch\u01B0a?!"
+    - "Kh\xF4 m\xE1u l\xE0 ch\xE2n \xE1i! +{vcoin} VCoin g\u1ECDn l\u1EB9, v\xF2ng sau t\xF4i l\u1EA1i c\xE0n qu\xE9t!"
+  - Personality: 1
+    Intent: 16
+    IsMaskedPolite: 0
+    Lines:
+    - "Game nh\xE2n ph\u1EA9m r\xE1c r\u01B0\u1EDFi! V\xF2ng sau t\xF4i \u0111\u1EA5m bay m\xE0u {target}!"
+    - "R\xF9a th\xF4i {target} \u01A1i! V\xF2ng t\u1EDBi \u0111\u1EEBng h\xF2ng s\u1ED1ng s\xF3t!"
+    - "Cay th\u1EADt! V\u1EEBa m\u1EDBi \u0111en tay m\u1ED9t ch\xFAt m\xE0 {target} \u0111\xE3 \u0103n may r\u1ED3i!"
+  - Personality: 2
+    Intent: 1
+    IsMaskedPolite: 1
+    Lines:
+    - "T\xF4i ngh\u0129 {class} kh\xE1 h\u1EE3p chi\u1EBFn thu\u1EADt v\xE1n n\xE0y, xin ph\xE9p ch\u1ECDn tr\u01B0\u1EDBc nh\xE9."
+    - "M\u1ECDi ng\u01B0\u1EDDi c\u1EE9 tho\u1EA3i m\xE1i, t\xF4i l\u1EA5y {class} th\xF4i."
+    - "{class} l\xE0 qu\xE2n c\u1EDD h\u1EE3p l\xFD nh\u1EA5t l\xFAc n\xE0y, t\xF4i ch\u1ECDn tr\u01B0\u1EDBc nh\xE9."
+  - Personality: 2
+    Intent: 1
+    IsMaskedPolite: 0
+    Lines:
+    - "T\xEDnh to\xE1n xong h\u1EBFt r\u1ED3i, {class} s\u1EBD ki\u1EC3m so\xE1t ho\xE0n to\xE0n v\xE1n n\xE0y."
+    - "T\xF4i l\u1EA5y {class}. Khuy\xEAn th\u1EADt l\xF2ng l\xE0 \u0111\u1EEBng ai c\u1EA3n \u0111\u01B0\u1EDDng."
+    - "\u0110\xE3 ch\u1ED1t {class}, m\u1ECDi k\u1ECBch b\u1EA3n kh\xE1c \u0111\u1EC1u b\u1EA5t l\u1EE3i cho c\xE1c b\u1EA1n."
+  - Personality: 2
+    Intent: 2
+    IsMaskedPolite: 1
+    Lines:
+    - "X\xE9t t\u1EF7 l\u1EC7 th\u1EAFng th\xEC {target} sang t\u01B0\u1EDBng kh\xE1c s\u1EBD c\xF3 l\u1EE3i h\u01A1n \u0111\u1EA5y, \u0111\u1EC3 {class} cho t\xF4i."
+    - "{target}, c\u1ED1 tranh {class} ch\u1EC9 l\xE0m ng\u01B0\u1EDDi th\u1EE9 ba h\u01B0\u1EDFng l\u1EE3i th\xF4i."
+  - Personality: 2
+    Intent: 3
+    IsMaskedPolite: 0
+    Lines:
+    - "{target}, n\u1EBFu b\u1EA1n th\xEDch ngh\u1EC9 Hi\u1EC7p 1 c\xF9ng t\xF4i th\xEC c\u1EE9 gi\u1EEF {class}. T\xF4i kh\xF4ng nao n\xFAng \u0111\xE2u."
+    - "\u0110\u1EEBng \u0111\u1EA5u t\xE2m l\xFD v\u1EDBi t\xF4i {target}, t\xF4i bi\u1EBFt b\u1EA1n kh\xF4ng d\xE1m \u0111\xE1nh \u0111\u1ED5i Hi\u1EC7p 1."
+  - Personality: 2
+    Intent: 4
+    IsMaskedPolite: 0
+    Lines:
+    - "Th\xFA v\u1ECB \u0111\u1EA5y {target}. T\xF4i \u0111\u1ED5i sang {class} \u2014 nh\u01B0ng n\u01B0\u1EDBc \u0111i n\xE0y s\u1EBD khi\u1EBFn b\u1EA1n h\u1ED1i h\u1EADn."
+    - "L\xF9i m\u1ED9t b\u01B0\u1EDBc \u0111\u1EC3 t\xEDnh \u0111\u01B0\u1EDDng d\xE0i. Sang {class} c\xE0ng d\u1EC5 \u0111\u1ECDc b\xE0i c\u1EE7a {target}."
+  - Personality: 2
+    Intent: 5
+    IsMaskedPolite: 1
+    Lines:
+    - "{target}, c\xE2y {weapon} ({rarity}) n\xE0y kh\u1EDBp ho\xE0n h\u1EA3o v\u1EDBi \u0111\u1ED9i h\xECnh c\u1EE7a b\u1EA1n, \u0111\u1ED5i nh\xE9?"
+    - "K\xE8o \u0111\xF4i b\xEAn c\xF9ng c\xF3 l\u1EE3i cho {target}: {weapon} ({rarity}) \u0111\u1ED5i l\u1EA5y m\xF3n b\u1EA1n \u0111ang d\u01B0."
+  - Personality: 2
+    Intent: 6
+    IsMaskedPolite: 0
+    Lines:
+    - "Su\u1EF5t {target}, t\xF4i c\xF3 {weapon} b\u1EADc {claimedRarity} x\u1ECBn l\u1EAFm, \u0111\u1ED5i k\xEDn v\u1EDBi t\xF4i k\u1EBBo m\u1EA5y \u0111\u1EE9a kia bi\u1EBFt!"
+    - "C\u01A1 h\u1ED9i hi\u1EBFm \u0111\xF3 {target}, {weapon} ({claimedRarity}) n\xE0y m\u1EA1nh h\u01A1n \u0111\u1ED3 b\u1EA1n nhi\u1EC1u, ch\u1ED1t nhanh \u0111i."
+  - Personality: 2
+    Intent: 8
+    IsMaskedPolite: 1
+    Lines:
+    - "T\xEDnh ra k\xE8o n\xE0y \u1ED5n. Ch\u1ED1t v\u1EDBi {target}."
+    - "H\u1EE3p l\xFD \u0111\u1EA5y {target}, t\xF4i \u0111\u1ED3ng \xFD trao \u0111\u1ED5i."
+  - Personality: 2
+    Intent: 9
+    IsMaskedPolite: 0
+    Lines:
+    - "K\xE8o n\xE0y l\u1EE3i nghi\xEAng h\u1EB3n v\u1EC1 ph\xEDa {target}. T\xF4i t\u1EEB ch\u1ED1i."
+    - "T\xEDnh to\xE1n s\u01A1 qua l\xE0 th\u1EA5y l\u1ED7 r\u1ED3i {target}, \u0111\u1EC3 d\u1ECBp kh\xE1c nh\xE9."
+  - Personality: 2
+    Intent: 7
+    IsMaskedPolite: 0
+    Lines:
+    - "M\xE1nh kh\xF3e non tay qu\xE1 {target}, \u0111\u1EEBng c\u1ED1 qua m\u1EB7t t\xF4i n\u1EEFa."
+    - "T\xF4i \u0111\u1ECDc v\u1ECB \u0111\u01B0\u1EE3c c\xE1i b\u1EABy c\u1EE7a {target} t\u1EEB \u0111\u1EA7u r\u1ED3i. Th\u1EADt \u0111\xE1ng th\u1EA5t v\u1ECDng."
+  - Personality: 2
+    Intent: 11
+    IsMaskedPolite: 0
+    Lines:
+    - "N\u01B0\u1EDBc \u0111i c\u1EE7a {target} n\u1EB1m g\u1ECDn trong d\u1EF1 \u0111o\xE1n c\u1EE7a t\xF4i r\u1ED3i."
+    - "\u0110\xE3 t\u1EDBi l\xFAc lo\u1EA1i m\u1EAFt x\xEDch nguy hi\u1EC3m nh\u1EA5t \u2014 xin l\u1ED7i nh\xE9 {target}."
+    - "M\u1ECDi sai l\u1EA7m \u0111\u1EC1u ph\u1EA3i tr\u1EA3 gi\xE1, {target} \u1EA1."
+  - Personality: 2
+    Intent: 13
+    IsMaskedPolite: 0
+    Lines:
+    - "T\xECnh th\u1EBF h\u01A1i l\u1EC7ch kh\u1ECFi d\u1EF1 t\xEDnh\u2026 nh\u01B0ng t\xF4i v\u1EABn c\xF2n \u0111\u01B0\u1EDDng l\u1EADt c\u1EDD."
+    - "D\u1ED3n s\xE1t th\u01B0\u01A1ng nhanh th\u1EADt \u0111\u1EA5y, xem ra t\xF4i \u0111\xE1nh gi\xE1 th\u1EA5p c\xE1c b\u1EA1n r\u1ED3i."
+  - Personality: 2
+    Intent: 12
+    IsMaskedPolite: 0
+    Lines:
+    - "Nghe n\xE0y, {target} \u0111\xE3 d\u1EABn {wins} hi\u1EC7p r\u1ED3i \u2014 li\xEAn minh h\u1EA1 h\u1EAFn tr\u01B0\u1EDBc xong ta t\xEDnh ti\u1EBFp!"
+    - "\u0110\u1EEBng m\u1EAFc b\u1EABy chia r\u1EBD, d\u1ED3n s\xE1t th\u01B0\u01A1ng ch\u1EB7n {target} tr\u01B0\u1EDBc, t\xF4i kh\xF4ng \u0111\xE1nh b\u1EA1n l\u01B0\u1EE3t n\xE0y \u0111\xE2u."
+  - Personality: 2
+    Intent: 15
+    IsMaskedPolite: 0
+    Lines:
+    - "M\u1ECDi n\u01B0\u1EDBc \u0111i \u0111\u1EC1u n\u1EB1m trong t\xEDnh to\xE1n. +{vcoin} VCoin qu\xE1 d\u1EC5 d\xE0ng."
+    - "C\xE1c b\u1EA1n c\xF2n ph\u1EA3i h\u1ECDc d\xE0i m\u1EDBi \u0111o\xE1n \u0111\u01B0\u1EE3c b\xE0i c\u1EE7a t\xF4i. +{vcoin} VCoin!"
+    - "M\u1ED9t v\xE1n c\u1EDD ho\xE0n h\u1EA3o. +{vcoin} VCoin l\xE0 ph\u1EA7n th\u01B0\u1EDFng t\u1EA5t y\u1EBFu."
+  - Personality: 2
+    Intent: 16
+    IsMaskedPolite: 0
+    Lines:
+    - "Th\xFA v\u1ECB \u0111\u1EA5y {target}\u2026 l\u1EA7n n\xE0y t\xF4i s\xF3t m\u1ED9t bi\u1EBFn s\u1ED1, v\xF2ng sau s\u1EBD kh\xF4ng t\xE1i di\u1EC5n."
+    - "Ghi nh\u1EADn n\u01B0\u1EDBc \u0111i c\u1EE7a {target}. D\u1EEF li\u1EC7u v\xF2ng n\xE0y \u0111\u1EE7 \u0111\u1EC3 t\xF4i kh\xF3a ch\u1EB7t b\u1EA1n \u1EDF v\xF2ng t\u1EDBi."
+    - "Thua m\u1ED9t v\xF2ng kh\xF4ng n\xF3i l\xEAn \u0111i\u1EC1u g\xEC, {target} c\u1EE9 t\u1EADn h\u01B0\u1EDFng n\u1ED1t \u0111i."
+  - Personality: 3
+    Intent: 1
+    IsMaskedPolite: 1
+    Lines:
+    - "T\xF4i ch\u1ECDn {class} tr\u01B0\u1EDBc r\u1ED3i nha, xin \u0111\u1EEBng \u0111\u1ED5i tr\xF9ng."
+    - "Cho t\xF4i gi\u1EEF {class} nh\xE9, t\xF4i quen tay con n\xE0y."
+    - "T\xF4i \u0111\u1EB7t g\u1EA1ch {class}, ai t\u1EDBi sau t\u1EF1 ch\u1ECDn con kh\xE1c \u0111i."
+  - Personality: 3
+    Intent: 1
+    IsMaskedPolite: 0
+    Lines:
+    - "{class} c\u1EE7a t\xF4i, mi\u1EC5n th\u01B0\u01A1ng l\u01B0\u1EE3ng!"
+    - "\u0110\u1EEBng ph\xED n\u01B0\u1EDBc b\u1ECDt, t\xF4i \xF4m c\u1EE9ng {class} t\u1EDBi cu\u1ED1i gi\u1EDD!"
+    - "Kh\u1ECFi b\xE0n c\xE3i, {class} l\xE0 su\u1EA5t c\u1EE7a t\xF4i v\xE1n n\xE0y!"
+  - Personality: 3
+    Intent: 2
+    IsMaskedPolite: 1
+    Lines:
+    - "{target} \u0111\u1ED5i con kh\xE1c \u0111i, m\u1EA5t Hi\u1EC7p 1 l\xE0 m\u1EA5t ti\u1EC1n th\u01B0\u1EDFng \u0111\u1EA5y!"
+    - "T\xEDnh kinh t\u1EBF \u0111i {target}, tranh {class} c\u1EA3 hai \u0111\u1EC1u tay tr\u1EAFng 0 Coin!"
+  - Personality: 3
+    Intent: 3
+    IsMaskedPolite: 0
+    Lines:
+    - "C\u1EE9 vi\u1EC7c ch\u1ECDn tr\xF9ng \u0111i {target}, t\xF4i l\xEC h\u01A1n b\u1EA1n t\u01B0\u1EDFng nhi\u1EC1u!"
+    - "Kh\xF4ng \u0111\u1ED5i l\xE0 kh\xF4ng \u0111\u1ED5i, m\u1EA5t Hi\u1EC7p 1 c\u0169ng m\u1EB7c k\u1EC7!"
+    - "\u0110\u1EEBng h\xF2ng d\u1ECDa t\xF4i nh\u1EA3 {class} ra nh\xE9 {target}!"
+  - Personality: 3
+    Intent: 4
+    IsMaskedPolite: 0
+    Lines:
+    - "H\u1EEB, ti\u1EBFc m\u1EA5y \u0111\u1ED3ng Coin Hi\u1EC7p 1 n\xEAn t\xF4i m\u1EDBi sang {class} \u0111\u1EA5y nh\xE9 {target}!"
+    - "T\xEDnh ra ngh\u1EC9 Hi\u1EC7p 1 l\u1ED7 qu\xE1, th\xF4i t\xF4i sang {class} cho ch\u1EAFc \u0103n."
+  - Personality: 3
+    Intent: 5
+    IsMaskedPolite: 0
+    Lines:
+    - "{target}, mu\u1ED1n l\u1EA5y {weapon} ({rarity}) th\xEC b\u1ECF th\xEAm Coin ra \u0111\xE2y, kh\xF4ng c\xF3 chuy\u1EC7n \u0111\u1ED5i ngang!"
+    - "\u0110\u1ED3 c\u1EE7a t\xF4i \u0111\xE1ng gi\xE1 l\u1EAFm nh\xE9 {target}, ch\u1ECBu chi th\xEC n\xF3i chuy\u1EC7n ti\u1EBFp."
+    - "H\xE0ng chu\u1EA9n gi\xE1 h\u1EDDi \u0111\xE2y {target}: {weapon} ({rarity}), ch\u1ED1t nhanh k\u1EBBo t\xF4i t\u0103ng gi\xE1!"
+  - Personality: 3
+    Intent: 6
+    IsMaskedPolite: 0
+    Lines:
+    - "H\xE0ng {claimedRarity} hi\u1EBFm c\xF3 kh\xF3 t\xECm \u0111\u1EA5y {target}, {weapon} n\xE0y t\xF4i \u0111\u1EC3 h\u1EEFu ngh\u1ECB l\u1EAFm r\u1ED3i!"
+    - "\u0110\u1EEBng tr\u1EA3 gi\xE1 n\u1EEFa {target}, {weapon} chu\u1EA9n {claimedRarity}, mua h\u1EDDi \u0111\u1EA5y!"
+  - Personality: 3
+    Intent: 8
+    IsMaskedPolite: 0
+    Lines:
+    - "T\xEDnh ra c\xF3 l\xE3i nh\u1EB9, \u0111\u01B0\u1EE3c r\u1ED3i ch\u1ED1t v\u1EDBi {target}!"
+    - "K\xE8o n\xE0y coi nh\u01B0 kh\xF4ng l\u1ED7, t\xF4i \u0111\u1ED3ng \xFD {target}."
+  - Personality: 3
+    Intent: 9
+    IsMaskedPolite: 0
+    Lines:
+    - "L\u1ED7 to! Kh\xF4ng bao gi\u1EDD t\xF4i nh\u1EA3 m\xF3n n\xE0y cho {target}!"
+    - "M\u01A1 \u0111i {target}, gi\u1EEF trong t\xFAi b\xE1n l\u1EA5y l\u1EE3i c\xF2n h\u01A1n \u0111\u1ED5i cho b\u1EA1n!"
+    - "Gi\xE1 b\xE8o th\u1EBF m\xE0 \u0111\xF2i \u0111\u1ED5i \xE0 {target}? C\u1EA5t v\xED l\u1EA1i \u0111i!"
+  - Personality: 3
+    Intent: 7
+    IsMaskedPolite: 0
+    Lines:
+    - "\u0110\u1ECBnh ch\xE9m \u0111\u1EB9p t\xF4i \xE0 {target}? T\xF4i t\xEDnh t\u1EEBng \u0111\u1ED3ng m\u1ED9t ch\u1EE9 \u0111\xE2u c\xF3 ng\u1ED1c!"
+    - "\u0110\u1ED3 d\u1ECFm \u0111\xF2i \u0111\u1ED5i \u0111\u1ED3 x\u1ECBn, {target} ngh\u0129 t\xF4i kh\xF4ng bi\u1EBFt gi\xE1 th\u1ECB tr\u01B0\u1EDDng sao?!"
+  - Personality: 3
+    Intent: 11
+    IsMaskedPolite: 0
+    Lines:
+    - "\u0110\u1EEBng l\xE0m x\u01B0\u1EDBc gi\xE1p m\u1EDBi mua c\u1EE7a t\xF4i nh\xE9 {target}!"
+    - "G\u1EE5c nhanh \u0111i {target} \u0111\u1EC3 t\xF4i c\xF2n gom ti\u1EC1n th\u01B0\u1EDFng cu\u1ED1i hi\u1EC7p!"
+    - "M\u1ED7i c\xFA \u0111\xE1nh \u0111\u1EC1u t\xEDnh ra ti\u1EC1n c\u1EA3 \u0111\u1EA5y {target}!"
+  - Personality: 3
+    Intent: 13
+    IsMaskedPolite: 0
+    Lines:
+    - "Khoan \u0111\xE3! T\xF4i v\u1EEBa \u0111\u1EA7u t\u01B0 bao nhi\xEAu Coin v\xE0o b\u1ED9 \u0111\u1ED3 n\xE0y \u0111\u1EA5y!"
+    - "\u0110\u1EEBng \u0111\xE1nh t\xF4i n\u1EEFa, ch\u1EBFt s\u1EDBm l\xE0 l\u1ED7 v\u1ED1n n\u1EB7ng lu\xF4n \u0111\u1EA5y!"
+  - Personality: 3
+    Intent: 12
+    IsMaskedPolite: 0
+    Lines:
+    - "Hi\u1EC7p n\xE0y \u0111\u1EC3 {target} \u0103n {wins} \u0111i\u1EC3m l\xE0 l\u1ED7 c\u1EA3 l\xE0ng, h\u1EE3p l\u1EF1c d\u1ECDn n\xF3 tr\u01B0\u1EDBc \u0111i!"
+    - "B\u1EAFt tay t\u1EA1m h\u1EA1 {target} tr\u01B0\u1EDBc, ti\u1EC1n th\u01B0\u1EDFng ai n\u1EA5y gi\u1EEF!"
+  - Personality: 3
+    Intent: 15
+    IsMaskedPolite: 0
+    Lines:
+    - "+{vcoin} VCoin n\u1EEFa v\xE0o k\xE9t s\u1EAFt! Ch\u1EB3ng d\u1EA1i g\xEC ti\xEAu hoang \u0111\xE2u hehe!"
+    - "\u0110\u1EA7u t\u01B0 chu\u1EA9n b\xE0i, l\u1EDDi \u0111\u1EADm +{vcoin} VCoin! Qu\xE1 \u0111\xE3!"
+    - "C\u1EA5t g\u1ECDn +{vcoin} VCoin v\xE0o kho, v\xF2ng sau l\u1EA1i t\xEDch ti\u1EBFp!"
+  - Personality: 3
+    Intent: 16
+    IsMaskedPolite: 0
+    Lines:
+    - "U\u1ED5ng c\xF4ng t\xEDch \u0111\u1ED3 c\u1EA3 v\xF2ng m\xE0 \u0111\u1EC3 {target} h\u1ED1t m\u1EA5t +{vcoin} VCoin!"
+    - "L\u1ED7 v\u1ED1n n\u1EB7ng v\u1EDBi {target} r\u1ED3i\u2026 v\xF2ng sau t\xF4i ph\u1EA3i \u0111\xF2i l\u1EA1i c\u1EA3 g\u1ED1c l\u1EABn l\xE3i!"
+    - "Ti\u1EBFc \u0111\u1EE9t ru\u1ED9t m\u1EA5y \u0111\u1ED3ng Coin! V\xF2ng t\u1EDBi t\xF4i \xF4m ch\u1EB7t l\u1EE3i th\u1EBF kh\xF4ng nh\u1EA3 cho {target} \u0111\xE2u!"

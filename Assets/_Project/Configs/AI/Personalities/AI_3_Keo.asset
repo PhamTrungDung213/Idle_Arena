@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ceab0fd024db0a4a93f976393221b4e, type: 3}
+  m_Name: AI_3_Keo
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.AIPersonalityConfig
+  AiId: 3
+  DisplayName: Keo
+  ArchetypeLabel: "Tham lam \xB7 C\u1EE9ng \u0111\u1EA7u"
+  PersonalityType: 3
+  AvatarSprite: {fileID: 21300000, guid: ad6c04400b3114a49a783056d2d51014, type: 3}
+  ThemeColor: {r: 1, g: 0.82, b: 0.28, a: 1}
+  VoicePitch: 0.94
+  InitialCivilityMask: 0.88
+  MaskDecaySpeed: 0.15
+  Stubbornness: 0.92
+  Greediness: 0.95
+  Aggressiveness: 0.52
+  DeceptionTendency: 0.68
+  PrivateChatTendency: 0.55
+  RecallMessageTendency: 0.25
+  DeleteMessageTendency: 0.25
+  SilenceOnGoodLootTendency: 0.9
+  VCoinSpendWillingness: 0.2
+  PreferredClasses: 03000000010000000400000002000000i

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d48d4b0b9f4282488304dcf03f84e28, type: 3}
+  m_Name: WindowPresetsConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WindowPresetsConfig
+  DefaultPresetIndex: 0
+  Presets:
+  - Name: "Vu\xF4ng Ti\xEAu Chu\u1EA9n 720\xD7720 (M\u1EB7c \u0111\u1ECBnh)"
+    Width: 720
+    Height: 720
+    LayoutMode: 0
+    DefaultAnchor: 4
+  - Name: "Vu\xF4ng G\u1ECDn 640\xD7640 (2\xD7 Pixel)"
+    Width: 640
+    Height: 640
+    LayoutMode: 0
+    DefaultAnchor: 1
+  - Name: "Vu\xF4ng V\u1EEBa 840\xD7840"
+    Width: 840
+    Height: 840
+    LayoutMode: 0
+    DefaultAnchor: 4
+  - Name: "Vu\xF4ng L\u1EDBn 960\xD7960 (3\xD7 Pixel)"
+    Width: 960
+    Height: 960
+    LayoutMode: 0
+    DefaultAnchor: 4
+  - Name: "Vu\xF4ng R\u1EA5t L\u1EDBn 1024\xD71024"
+    Width: 1024
+    Height: 1024
+    LayoutMode: 0
+    DefaultAnchor: 4
+  - Name: "Vu\xF4ng Si\xEAu L\u1EDBn 1120\xD71120"
+    Width: 1120
+    Height: 1120
+    LayoutMode: 0
+    DefaultAnchor: 4
+  - Name: "Vu\xF4ng 2K/4K 1280\xD71280 (4\xD7 Pixel)"
+    Width: 1280
+    Height: 1280
+    LayoutMode: 0
+    DefaultAnchor: 4

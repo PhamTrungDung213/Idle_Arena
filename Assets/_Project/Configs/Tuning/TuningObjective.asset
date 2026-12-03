@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9e80721dc5f59a4aba757e6f2df7eb8, type: 3}
+  m_Name: TuningObjective
+  m_EditorClassIdentifier: AIArena.Editor::AIArena.Tuning.TuningObjectiveSO
+  WeightDrama: 1
+  WeightBore: 1.15
+  WeightBalance: 4.5
+  WeightAiParity: 1.5
+  WeightIdentity: 1.6
+  WeightDiplomacy: 1.25
+  ClassBalanceTolerance: 0.03
+  AiParityTolerance: 0.05
+  MinAiSignatureDistance: 0.14
+  AllianceRateMin: 0.3
+  AllianceRateMax: 0.8
+  BetrayalRateMin: 0.15
+  BetrayalRateMax: 0.5
+  HardClassMinWinRate: 0.12
+  HardClassMaxWinRate: 0.4
+  AcceptMargin: 0.015

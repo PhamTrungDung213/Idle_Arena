@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7890a3091da3ece488fb1dd3d8355915, type: 3}
+  m_Name: season_forbidden_art
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.RuleModifierSO
+  Id: season_forbidden_art
+  DisplayName: "M\xF9a C\u1EA5m Thu\u1EADt"
+  Description: "M\u1ED9t k\u1EF9 n\u0103ng ng\u1EABu nhi\xEAn b\u1ECB phong \u1EA5n su\u1ED1t c\u1EA3 m\xF9a."
+  Icon: {fileID: 21300000, guid: 198ec0b88ffc77247840f437a2c9bee1, type: 3}
+  Category: 3
+  Tags: 1
+  IsRoundEvent: 0
+  BlocksEvents: 0
+  Enabled: 1
+  ClassPowerDelta:
+  - 0
+  - 0
+  - 0
+  - 0
+  ExclusiveWith: []
+  Effects:
+  - EffectType: 10
+    ClassFilter: 0
+    SourceFilter: 0
+    SkillFilter: 0
+    ApplyToAllSkills: 0
+    StatTarget: 0
+    DiplomacyTarget: 0
+    Op: 0
+    Value: 0
+    BoolValue: 0
+    RandomSkillPool: 0b00000004000000070000000c000000i

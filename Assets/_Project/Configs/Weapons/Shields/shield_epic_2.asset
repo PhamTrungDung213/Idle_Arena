@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: shield_epic_2
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: shield_epic_2
+  DisplayName: "Khi\xEAn Aegis C\u1ED5"
+  Description: "Khi\xEAn Aegis C\u1ED5 (Epic) cho Paladin. Sai class ch\u1EC9 nh\u1EADn +26 HP."
+  WeaponType: 3
+  RequiredClass: 4
+  Rarity: 2
+  Icon: {fileID: 21300000, guid: 537e44d4c3eba444e99b459b1d533d1f, type: 3}
+  HpBonus: 26
+  AttackBonus: 11
+  DefenseBonus: 8
+  ManaBonus: 0
+  CritChanceBonus: 0.04
+  SpecialEffect: 8
+  SpecialValue: 7
+  CustomBuyPrice: 0

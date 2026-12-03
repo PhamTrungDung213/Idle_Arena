@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: sword_epic_1
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: sword_epic_1
+  DisplayName: "Ma Ki\u1EBFm H\xFAt H\u1ED3n"
+  Description: "Ma Ki\u1EBFm H\xFAt H\u1ED3n (Epic) cho Warrior. Sai class ch\u1EC9 nh\u1EADn +28 HP."
+  WeaponType: 0
+  RequiredClass: 1
+  Rarity: 2
+  Icon: {fileID: 21300000, guid: 3e1d1b496b7b06b44ae4238f1c407404, type: 3}
+  HpBonus: 28
+  AttackBonus: 13
+  DefenseBonus: 5
+  ManaBonus: 0
+  CritChanceBonus: 0.04
+  SpecialEffect: 7
+  SpecialValue: 18
+  CustomBuyPrice: 0

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21d595b2027a1b45831f492f51049c6, type: 3}
+  m_Name: shield_rare_2
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.WeaponConfig
+  WeaponId: shield_rare_2
+  DisplayName: "Khi\xEAn Lam Ng\u1ECDc"
+  Description: "Khi\xEAn Lam Ng\u1ECDc (Rare) cho Paladin. Sai class ch\u1EC9 nh\u1EADn +17 HP."
+  WeaponType: 3
+  RequiredClass: 4
+  Rarity: 1
+  Icon: {fileID: 21300000, guid: 4daddabfec0872846b2c2489a54a7440, type: 3}
+  HpBonus: 17
+  AttackBonus: 7
+  DefenseBonus: 5
+  ManaBonus: 0
+  CritChanceBonus: 0.02
+  SpecialEffect: 4
+  SpecialValue: 5
+  CustomBuyPrice: 0

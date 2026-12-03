@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eafc8ef547cddc48a4f4c74e1e7daf6, type: 3}
+  m_Name: SeasonConfig
+  m_EditorClassIdentifier: AIArena.Runtime::AIArena.Data.SeasonConfigSO
+  EnableSeasons: 1
+  SectionsPerSeason: 10
+  RoundEventChance: 0.35
+  NoRepeatSeasons: 2
+  ModifiersSeasons1To3: 1
+  ModifiersSeason4Plus: 2
+  MultCapMin: 0.5
+  MultCapMax: 2
+  NetPowerCap: 0.15
+  DominantClassThreshold: 0.3
+  WeakClassThreshold: 0.18
+  HighBoringRateThreshold: 0.35
+  SeasonChangeConfidenceDecay: 0.5
+  SeasonChangeExperienceReset: 0.3
+  SeasonTrustRegression: 0.25
+  SeasonModifiers:
+  - {fileID: 11400000, guid: 8c5f010013b5846479b9285077b16625, type: 2}
+  - {fileID: 11400000, guid: 9b77b8e81bdaa1343b9ca7d1ea3954c4, type: 2}
+  - {fileID: 11400000, guid: a84d7ea74d8ca0541b93d41e90aa8507, type: 2}
+  - {fileID: 11400000, guid: 7141ad334d3a9ba4999f5dccf3b92f82, type: 2}
+  - {fileID: 11400000, guid: 51174e3447302694a8e5846e9bd74c76, type: 2}
+  - {fileID: 11400000, guid: a2674cc34edc2c2419810ef641252ec4, type: 2}
+  - {fileID: 11400000, guid: f3236629ee6887c43bc49f135e401236, type: 2}
+  - {fileID: 11400000, guid: 87c6ec552a4b8df478be5de498e0bd6f, type: 2}
+  - {fileID: 11400000, guid: 900adb36ba474254c92439301eea3618, type: 2}
+  - {fileID: 11400000, guid: 63f1c2b79ca5b0f44a268f7471a5e390, type: 2}
+  - {fileID: 11400000, guid: 0942a07fb68b2a0439b4e018ec1ab847, type: 2}
+  - {fileID: 11400000, guid: 06f8d2c17221db64ca164fa4e00f991a, type: 2}
+  RoundEvents:
+  - {fileID: 11400000, guid: 51647a1d84d85604b8f4ebe255dc0bca, type: 2}
+  - {fileID: 11400000, guid: a3c4e19a0bf7b7143b7318b1e5e9f849, type: 2}
+  - {fileID: 11400000, guid: a041bbff7032be74fbdeeb0b140b95ff, type: 2}
+  - {fileID: 11400000, guid: 754b8bf09b4a1674fae682f41210de1a, type: 2}
+  IconSeasonCrown: {fileID: 21300000, guid: 5d99b920d422edf49bd677be7dcfa9e5, type: 3}
+  IconSeasonRule: {fileID: 21300000, guid: 198ec0b88ffc77247840f437a2c9bee1, type: 3}
+  IconRoundEvent: {fileID: 21300000, guid: f5b059158bbf76e409fedbad71700a8c, type: 3}

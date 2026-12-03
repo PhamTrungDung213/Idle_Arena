@@ -1,0 +1,43 @@
+{
+  "name": "Paladin_Hurt",
+  "master": "../../sprites/Hero_Paladin.pgrid",
+  "style": "smooth",
+  "loop": false,
+  "anchor": "bottom",
+  "root_motion": true,
+  "ppu": 64,
+  "pivot": "bottom",
+  "checks": {
+    "centroid_tolerance": 24.0,
+    "max_changed_ratio": 1.0
+  },
+  "frames": [
+    {
+      "id": "f0",
+      "kind": "key",
+      "base": "master",
+      "duration_ms": 70,
+      "patch": "f0.patch"
+    },
+    {
+      "id": "f1",
+      "kind": "key",
+      "base": "master",
+      "duration_ms": 95,
+      "patch": "f1.patch"
+    },
+    {
+      "id": "f2",
+      "kind": "key",
+      "base": "master",
+      "duration_ms": 85,
+      "patch": "f2.patch"
+    },
+    {
+      "id": "f3",
+      "kind": "key",
+      "base": "master",
+      "duration_ms": 90
+    }
+  ]
+}
